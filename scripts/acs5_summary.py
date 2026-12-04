@@ -62,7 +62,7 @@ def main():
             print(f"  {k} {area}: econ n {a['economics']['n']} median {a['economics'].get('median')} "
                   f"hidden {a['economics']['hidden']} ({a['economics']['reason']}); all n {a['all']['n']}; "
                   f"majors hidden {hid}/72; econ vs major {dict(labs)}; econ vs all {a['econ_vs_all']['label']}")
-    for name in ("local_ages_35_45", "local_pernp", "local_sf_with_08625"):
+    for name in ("local_ages_35_45", "local_pernp", "local_paso_del_norte"):
         for area, a in var[name].items():
             hid = sum(r["major"]["hidden"] for m, r in a["by_major"].items() if m != ECON)
             print(f"  variant {name} {area}: econ n {a['economics']['n']} median {a['economics'].get('median')} "

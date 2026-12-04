@@ -71,8 +71,8 @@ page:
             chosen major's same-job headline); the third = Bleemer and Mehta, see open_calls"
     rank: "rank only, no range (ruled 2026-10-24): economics and the chosen major on the four measures;
            switches graduate degrees / full-time for pay; hidden = 'not enough data'"
-    local: "Florida and South Florida: economics, the chosen major, all majors; switches as the file;
-            the G1 footnote on PUMA 08625"
+    local: "UTEP fork: Texas card (economics, the chosen major, all majors) and an El Paso County all-majors
+            reference card; switches as the file; opens on bachelor's only, full-time"
   table: "every chart has a <details> data table (caption, th scope) with the same numbers"
   heights: "fixed iframe height per panel at 320 / 380 / 640 px, measured by the harness and written to
             site/heights.json; samejob sized for its tallest state (10 rows shown). AMENDED: one Canvas

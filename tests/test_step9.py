@@ -149,13 +149,13 @@ class Step9(unittest.TestCase):
 
     def test_H4_puma_list(self):
         c = self.get("codes")
-        c["south_florida_pumas"] = c["south_florida_pumas"][1:]
+        c["el_paso_pumas"] = c["el_paso_pumas"][1:]
         self.put("codes", c)
-        self.assert_held("H4_south_florida")
+        self.assert_held("H4_local_pumas")
 
     def test_H5_cell_rule(self):
         lo = self.get("local")
-        cell = lo["grad=0|fulltime=1"]["florida"]["economics"]
+        cell = lo["grad=0|fulltime=1"]["texas"]["economics"]
         self.assertFalse(cell["hidden"])
         cell["n"] = 50
         self.put("local", lo)
@@ -242,7 +242,7 @@ class Step9(unittest.TestCase):
     # ---------- warnings (publish still succeeds) ----------
     def test_W1_economics_pay(self):
         lo = self.get("local")
-        lo["grad=0|fulltime=1"]["florida"]["economics"]["median"] *= 1.2
+        lo["grad=0|fulltime=1"]["texas"]["economics"]["median"] *= 1.2
         self.put("local", lo)
         self.assertTrue(self.warnings()["W1"])
         self.assertIn("W1 economics pay moved > 8%: 1", self.publish_ok())

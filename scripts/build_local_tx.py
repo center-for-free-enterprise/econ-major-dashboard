@@ -1,16 +1,9 @@
-"""UTEP fork: the local panel for Texas and El Paso (replaces Florida and South Florida).
+"""UTEP fork: quick rebuild of the local panel (Texas and El Paso County) only.
 
-Same rules as panel 5 in spec/acs5-panels.yaml (ages 25-54 reweighted to the area's age mix, wages in 2024
-dollars, D5 hide rule, 4 switch settings), computed with the same local() function from build_acs5_panels.py.
-Only the input differs: the 2020-24 5-year PUMS state files for Texas (48) and New Mexico (35), not the
-national file, so the run downloads ~0.4 GB instead of ~2.9 GB.
-
-Areas shown:
-  texas   : STATE == 48
-  el_paso : STATE == 48 and PUMA in the PUMAs that lie fully inside El Paso County (141), read from the frozen
-            2020 tract -> PUMA file (the South Florida G1 rule, applied to El Paso)
-Diagnostic only (not shown): paso_del_norte = El Paso PUMAs + PUMAs fully inside Dona Ana County, NM (35/013),
-the fallback if economics is hidden in El Paso.
+The full build (scripts/build_acs5_panels.py) already computes this panel from the national file. This script
+recomputes just the local panel, with the same local() function and the same areas (scripts/local_areas.py),
+from the 2020-24 5-year PUMS state files for Texas (48) and New Mexico (35): ~0.4 GB instead of ~2.9 GB.
+Use it after a change to the local-panel rules; the numbers match the full build's.
 
 Run from the repo root after the inputs are in raw/ (see .github/workflows/local-build.yml):
     python3 scripts/build_local_tx.py
@@ -33,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_acs5_panels import ECON, WCOLS, dump, local, sha  # noqa: E402  (one rule set for the local panel)
 from build_rank_panel import major_map  # noqa: E402
+from local_areas import AREA_LABELS, assert_present, local_areas  # noqa: E402
 from vintage import V  # noqa: E402
 
 REPS = [f"PWGTP{i}" for i in range(1, 81)]
@@ -40,10 +34,7 @@ COLS = ["SERIALNO", "SPORDER", "STATE", "PUMA", "ADJINC", "AGEP", "SCHL", "SCH",
         "WAGP", "PERNP", "FOD1P", "OCCP", "PWGTP"] + REPS
 DTYPES = {"SERIALNO": str, "OCCP": str, "FOD1P": "Int64", "PUMA": str, "STATE": str}
 STATES = {"48": "tx", "35": "nm"}
-EL_PASO = ("48", {"141"})
-DONA_ANA = ("35", {"013"})
 SETTINGS = [(g, f) for g in (False, True) for f in (True, False)]
-AREA_LABELS = {"texas": "Living in Texas", "el_paso": "Living in El Paso"}
 
 
 def state_zip(st):
@@ -62,14 +53,6 @@ def read_state(st):
     df["STATE"] = df.STATE.str.zfill(2)
     df["PUMA"] = df.PUMA.str.zfill(5)
     return df
-
-
-def pumas_inside(tract, state, counties):
-    s = tract[tract.STATEFP == state]
-    sets = s.groupby("PUMA5CE").COUNTYFP.apply(set)
-    inside = sorted(p for p, cs in sets.items() if cs <= counties)
-    straddle = sorted(p for p, cs in sets.items() if cs & counties and not cs <= counties)
-    return inside, straddle
 
 
 def econ_summary(loc):
@@ -98,13 +81,11 @@ def main():
     print(f"read {len(df):,} BA+ records (TX + NM), {time.time() - t0:.0f} s", flush=True)
 
     tract = pd.read_csv(V.tract_puma, dtype=str, encoding="utf-8-sig")
-    ep, ep_straddle = pumas_inside(tract, *EL_PASO)
-    da, da_straddle = pumas_inside(tract, *DONA_ANA)
-    assert ep, "no PUMA lies fully inside El Paso County"
-    in_tx = (df.STATE == "48").to_numpy()
-    in_ep = in_tx & df.PUMA.isin(ep).to_numpy()
-    in_da = (df.STATE == "35").to_numpy() & df.PUMA.isin(da).to_numpy()
-    areas = {"texas": in_tx, "el_paso": in_ep}
+    la = local_areas(df, tract)
+    assert_present(la)
+    areas, P = la["areas"], la["pumas"]
+    ep, ep_straddle, da, da_straddle = (P["el_paso_pumas"], P["el_paso_straddling_pumas"],
+                                        P["dona_ana_pumas"], P["dona_ana_straddling_pumas"])
 
     loc = {}
     for grad, ft in SETTINGS:
@@ -112,7 +93,7 @@ def main():
     print(f"local panel: {time.time() - t0:.0f} s", flush=True)
     pdn = {}
     for grad, ft in SETTINGS:
-        pdn[f"grad={int(grad)}|fulltime={int(ft)}"] = local(df, majors, {"paso_del_norte": in_ep | in_da},
+        pdn[f"grad={int(grad)}|fulltime={int(ft)}"] = local(df, majors, la["diagnostic"],
                                                             grad, ft, (25, 54), True, "pay_wagp")
 
     diag = {"el_paso_pumas": ep, "el_paso_straddling_pumas": ep_straddle,

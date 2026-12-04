@@ -3,9 +3,9 @@
 Spec: spec/acs5-panels.yaml (written 2026-10-25 before any estimate; ledger E33-E35). Builds
   - same occupation (panel 3): each major's top 10 jobs; economics vs the major vs everyone in the
     job, ages 25-54 reweighted to the job's age mix (D4); graduate switch
-  - local (panel 5): Florida and South Florida; economics vs the major vs all majors; 4 switch settings
-and, for the instructor calls, the variants (G1 South Florida PUMAs, L1 local ages, P1 pay measure,
-D4 check ages 35-45). Every cell: n, estimate, SDR SE and MOE from PWGTP1-80, hidden flag + reason.
+  - local (panel 5): Texas and El Paso County (UTEP fork; areas in scripts/local_areas.py); economics vs the
+    major vs all majors; 4 switch settings
+and the variants (L1 local ages, P1 pay measure, D4 check ages 35-45, Paso del Norte diagnostic). Every cell: n, estimate, SDR SE and MOE from PWGTP1-80, hidden flag + reason.
 
 Run from the repo root (after scripts/extract_acs5.py):  python3 scripts/build_acs5_panels.py
 Reads cache/acs5-2020-2024-ba.parquet, spec/, raw/benchmarks/ (read-only).
@@ -27,6 +27,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_rank_panel import major_map, medians  # noqa: E402  (one map rule and one median rule for the page)
+from local_areas import AREA_LABELS, assert_present, local_areas  # noqa: E402  (UTEP fork: one definition of the local areas)
 from occp_labels import census_occp_labels  # noqa: E402
 from vintage import V  # noqa: E402  (spec/vintage.json; spec/scheduler.yaml 11.1)
 
@@ -34,8 +35,6 @@ REPS = [f"PWGTP{r}" for r in range(1, 81)]
 WCOLS = ["PWGTP"] + REPS                      # column 0 = full-sample weight
 Z90 = 1.645
 ECON = "Economics"
-SF_COUNTIES = {"086", "011", "099"}           # Miami-Dade, Broward, Palm Beach
-EXTRA_SF_PUMA = "08625"                       # Monroe County + 10 Miami-Dade tracts (G1 variant)
 STATS = {"neg_weight_cells": 0}
 
 
@@ -290,13 +289,11 @@ def main():
              "occp_without_label": sorted({int(c) for c in df.OCCP.dropna()} - set(occ_label))}
     tract = pd.read_csv(V.tract_puma, dtype=str,
                         encoding="utf-8-sig")
-    fl = tract[tract.STATEFP == "12"]
-    inside = sorted(p for p, cs in fl.groupby("PUMA5CE").COUNTYFP.apply(set).items() if cs <= SF_COUNTIES)
-    gates["south_florida_pumas"] = len(inside)
+    la = local_areas(df, tract)
+    assert_present(la)
+    areas, pumas = la["areas"], la["pumas"]
+    gates["el_paso_pumas"] = len(pumas["el_paso_pumas"])
     print("gates:", gates, flush=True)
-
-    in_fl = (df.STATE == "12").to_numpy()
-    areas = {"florida": in_fl, "south_florida": in_fl & df.PUMA.isin(inside).to_numpy()}
 
     bundle, variants = {}, {}
     # Panel 3, default (D4: ages 25-54 reweighted; wages)
@@ -314,7 +311,7 @@ def main():
                                                         "pay_pernp", rows_from=tops["grad=0"])[0]
     print(f"  same occupation variants: {time.time() - t0:.0f} s", flush=True)
 
-    # Panel 5, default (L1: 25-54 reweighted; G1: 52 PUMAs; P1: wages), 4 switch settings
+    # Panel 5, default (L1: 25-54 reweighted; P1: wages), 4 switch settings; Texas and El Paso County
     loc = {}
     for grad in (False, True):
         for ft in (True, False):
@@ -323,8 +320,8 @@ def main():
     dflt = "grad=0|fulltime=1"
     variants["local_ages_35_45"] = local(df, majors, areas, False, True, (35, 45), False, "pay_wagp")
     variants["local_pernp"] = local(df, majors, areas, False, True, (25, 54), True, "pay_pernp")
-    variants["local_sf_with_08625"] = local(df, majors, {"south_florida": in_fl & df.PUMA.isin(inside + [EXTRA_SF_PUMA]).to_numpy()},
-                                            False, True, (25, 54), True, "pay_wagp")
+    variants["local_paso_del_norte"] = local(df, majors, la["diagnostic"], False, True, (25, 54), True, "pay_wagp")
+    variants["local_pumas"] = pumas
     print(f"  local: {time.time() - t0:.0f} s", flush=True)
     life, life_negative = lifetime(df, majors)
     print(f"  lifetime: {time.time() - t0:.0f} s", flush=True)
@@ -350,7 +347,8 @@ def main():
              # Step 10 (spec/front-end.yaml panel_1_addition): the side-by-side panel, from the same 1-year build
              "compare.json": V.compare_json.read_bytes(),
              "codes.json": dump({"acs5": codes, "acs1": {"FOD1P": prof1["FOD1P"], "SOCP": prof1["SOCP"]},
-                                 "south_florida_pumas": inside}).encode(),
+                                 "el_paso_pumas": pumas["el_paso_pumas"],
+                                 "local_areas": AREA_LABELS}).encode(),
              "same_occupation.json": dump(bundle["same_occupation"]).encode(),
              "local.json": dump(bundle["local"]).encode(),
              "lifetime.json": dump(life).encode()}

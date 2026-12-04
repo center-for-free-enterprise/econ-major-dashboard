@@ -1,15 +1,17 @@
-# UTEP fork: Texas
+# UTEP version: Texas
 
-This fork of [bryanpcutsinger/econ-major-dashboard](https://github.com/bryanpcutsinger/econ-major-dashboard),
-adapted with the author's permission, is maintained by the Center for Free Enterprise (C4FE), Woody L. Hunt College of
-Business, UTEP. What changed:
+Started from [bryanpcutsinger/econ-major-dashboard](https://github.com/bryanpcutsinger/econ-major-dashboard),
+adapted with the author's permission, and maintained independently by the Center for Free Enterprise (C4FE),
+Woody L. Hunt College of Business, UTEP. It does not pull from or depend on the original repository. What changed:
 
 - **Local panel:** Texas and El Paso County (PUMAs fully inside county 48141) replace Florida and South Florida.
-  Built by `scripts/build_local_tx.py`, which reuses `local()` from `build_acs5_panels.py` unchanged, on the Texas and
-  New Mexico 5-year PUMS state files. Run it with the **local-build** workflow (Actions tab, manual). It writes a new
-  bundle (the live bundle with `local.json` and `codes.json` replaced) and points `data/current.json` at it.
-  `output/checks/local-tx-diagnostics.json` also reports a Paso del Norte area (El Paso + Dona Ana County, NM)
-  as a fallback; it is not shown on the page.
+  The areas are defined once, in `scripts/local_areas.py`, and used by both builds:
+  - the **full build** (`scripts/build_acs5_panels.py`, national 5-year file, via `data-check`) computes the Texas
+    panel along with every other 5-year panel; nothing in the build refers to Florida;
+  - the **quick rebuild** (`scripts/build_local_tx.py`, Texas and New Mexico state files, ~0.4 GB, via the manual
+    **local-build** workflow) recomputes only `local.json` and `codes.json` on top of the live bundle.
+  Gate H4 (`H4_local_pumas`) holds a bundle whose El Paso PUMA list changed. A Paso del Norte area
+  (El Paso + Dona Ana County, NM) is computed as a diagnostic only.
 - **Page shows Texas only:** El Paso samples by major are too small (at most 7 of 73 majors reportable; economics never),
   so the page shows the Texas card plus an El Paso County all-majors reference figure. The bundle still holds the
   El Paso by-major cells. The local panel opens on bachelor's only, full-time, like the national pay ranks.
@@ -18,11 +20,10 @@ Business, UTEP. What changed:
   (`verdictText()` in `site/app.js`).
 - **Root redirect and 404:** `index.html` at the repo root sends visitors to `site/`; `404.html` is a branded not-found page.
 - **Branding:** UTEP 2026 Visual Brand Guide colors and fonts (Inter / Inter Tight).
-- **Unchanged:** every national panel (side by side, lifetime, same job, rank, cause) uses the upstream bundle as published.
+- **National panels** (side by side, lifetime, same job, rank, cause) follow the original methods; the bundle live
+  as of December 2026 was built by the original project, and later bundles are built here.
 
-Note: a full rebuild with the upstream `data-check` workflow still produces the Florida local panel; run
-**local-build** after it. `data-check` is manual-only here; do not arm its monthly schedule (commented out upstream)
-without adding a local-build step, or the Florida panel will return automatically.
+The text below is the original project's README, kept for its method notes.
 
 ---
 

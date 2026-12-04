@@ -49,7 +49,7 @@ for y in [2018, 2023]:
         SOURCES.append(("census-codelists", f"{v}-{y}.json", CENSUS_API.format(y=y, v=v)))
 
 # Step 8 (2020-24 5-year file): its user guide and data dictionary, and the 2020 tract -> PUMA
-# relationship file (a tract GEOID starts with state + county FIPS) for the South Florida PUMAs.
+# relationship file (a tract GEOID starts with state + county FIPS) for the local-panel PUMAs (UTEP fork: El Paso County; scripts/local_areas.py).
 PUMS_DOCS = "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/"
 SOURCES += [
     ("census-5yr", "2020_2024ACS_PUMS_User_Guide.pdf", PUMS_DOCS + "2020_2024ACS_PUMS_User_Guide.pdf"),

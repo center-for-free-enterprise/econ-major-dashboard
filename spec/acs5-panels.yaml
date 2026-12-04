@@ -58,10 +58,11 @@ same_occupation:               # panel 3
   check_variant: "ages 35-45, no reweighting (D4 check); computed, not shown; report label agreement"
 
 local:                         # panel 5
-  areas:
-    florida: "STATE == 12"
-    south_florida: "STATE == 12 and PUMA in the 52 PUMAs that lie fully inside Miami-Dade (086),
-                    Broward (011), and Palm Beach (099) (frozen 2020 tract -> PUMA file; 24 + 17 + 11)"   # call G1
+  areas:                       # UTEP fork: defined once in scripts/local_areas.py (upstream: Florida / South Florida, call G1)
+    texas: "STATE == 48"
+    el_paso: "STATE == 48 and PUMA in the PUMAs that lie fully inside El Paso County (141) (frozen 2020 tract -> PUMA
+              file; 6 PUMAs). The page shows only the all-majors figure: by-major samples are too small"
+    paso_del_norte: "diagnostic only, not shown: El Paso PUMAs + PUMAs fully inside Dona Ana County, NM (35013)"
   groups: {economics: "Economics group", major: "chosen major", all: "all majors in the area"}
   ages: [25, 54]                # call L1; variant ages 35-45 computed and reported
   age_reweighting: "as same_occupation, target = all majors in the area"

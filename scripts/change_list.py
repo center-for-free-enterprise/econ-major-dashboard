@@ -174,7 +174,7 @@ def announcement(cl):
     y = cl["years"]["new"] or {}
     return ("The \"Explore your major\" page now uses new Census data: "
             f"{y.get('rank', '[1-year]')} for the side-by-side and rank panels, and "
-            f"{y.get('other', '[5-year]')} for the same-occupation and South Florida panels. "
+            f"{y.get('other', '[5-year]')} for the same-occupation and Texas panels. "
             "Some numbers and labels changed. Open the page to see your major next to economics.")
 
 

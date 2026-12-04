@@ -32,7 +32,7 @@ RATES = ("unemployment", "underemployment")
 SHAPE_VARS = ["SERIALNO", "SPORDER", "STATE", "AGEP", "SCHL", "SCH", "ESR", "WKHP", "WKWN", "WAGP",
               "PERNP", "COW", "MIL", "SEX", "RELSHIPP", "PWGTP"]
 NAME_ONLY = {"SERIALNO"}
-GATES = ["H1_outputs", "H2_codes_mapped", "H3_majors_present", "H4_south_florida", "H5_cell_rules",
+GATES = ["H1_outputs", "H2_codes_mapped", "H3_majors_present", "H4_local_pumas", "H5_cell_rules",
          "H6_labels", "H7_sample_size", "H8_dictionary", "H9_source_revision", "H10_provenance"]
 
 
@@ -182,16 +182,19 @@ def h3_majors_present(b):
     return bad
 
 
-def h4_south_florida(b, live):
-    new = (b["codes"] or {}).get("south_florida_pumas")
+def h4_local_pumas(b, live):
+    """UTEP fork: the El Paso County PUMA list (scripts/local_areas.py) must not change silently between bundles."""
+    new = (b["codes"] or {}).get("el_paso_pumas")
     if not new:
-        return ["codes.json has no South Florida PUMA list"]
+        return ["codes.json has no El Paso PUMA list"]
     if live is None or live.get("codes") is None:
         return []                                        # first bundle with a list: nothing to compare
-    old = live["codes"].get("south_florida_pumas")
+    old = live["codes"].get("el_paso_pumas")
+    if old is None:
+        return []                                        # live bundle predates the list (note added by the caller)
     if new != old:
-        return [f"South Florida PUMA list changed: dropped {sorted(set(old) - set(new))}, "
-                f"added {sorted(set(new) - set(old))} (G1 needs a new reading)"]
+        return [f"El Paso PUMA list changed: dropped {sorted(set(old) - set(new))}, "
+                f"added {sorted(set(new) - set(old))} (check the tract -> PUMA file before publishing)"]
     return []
 
 
@@ -409,11 +412,12 @@ def run(data, bid, live_bid=None, dictionary_1y=None, dictionary_5y=None, probe=
         for g in GATES[1:]:                              # nothing else can be read
             res[g] = (["not run: H1 failed"], [])
     else:
-        notes4 = ["first bundle with a PUMA list"] if live is None or live.get("codes") is None else []
+        notes4 = (["first bundle with a PUMA list"] if live is None or live.get("codes") is None
+                  else ["live bundle has no El Paso PUMA list"] if "el_paso_pumas" not in live["codes"] else [])
         notes7 = ["first bundle with stats"] if live is None or not live["manifest"].get("stats") else []
         res["H2_codes_mapped"] = (h2_codes_mapped(b), [])
         res["H3_majors_present"] = (h3_majors_present(b), [])
-        res["H4_south_florida"] = (h4_south_florida(b, live), notes4)
+        res["H4_local_pumas"] = (h4_local_pumas(b, live), notes4)
         res["H5_cell_rules"] = (h5_cell_rules(b), [])
         res["H6_labels"] = (h6_labels(b), [])
         res["H7_sample_size"] = (h7_sample_size(b, live), notes7)

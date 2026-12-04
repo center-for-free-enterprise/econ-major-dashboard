@@ -29,8 +29,8 @@ inputs:
           the real data/current.json"
 
 bundle_additions:              # build changes (the only ones); manifest-only change for v1's numbers
-  codes.json: "code lists used: 5-year FOD1P, OCCP, INDP, STATE+PUMA; 1-year FOD1P, SOCP; the South
-               Florida PUMA list (G1 = A); aggregates only"
+  codes.json: "code lists used: 5-year FOD1P, OCCP, INDP, STATE+PUMA; 1-year FOD1P, SOCP; the El Paso
+               County PUMA list (UTEP fork, scripts/local_areas.py; upstream used South Florida, G1 = A); aggregates only"
   manifest.stats: "per source: records kept and the PWGTP sum of the extract (5-year: BA+ ages 22-65;
                    1-year: BA+ ages 22-45 before the 73-group filter), unmapped-FOD1P persons, and
                    (1-year) civilian employed recent graduates (ESR 1-2) with no O*NET score. AMENDED:
@@ -61,9 +61,9 @@ hard_gates:                    # any fail -> no publish; live bundle unchanged; 
            dropped 2026-10-25 (instructor; ledger E40))"
     template: gate-hold
     test: "delete one major from same_occupation grad=0 (re-signed)"
-  H4_south_florida:
-    rule: "the South Florida PUMA list in codes.json equals the live bundle's (G1 = A). A changed list
-           (e.g. 2030 PUMAs) holds for a new G1 reading"
+  H4_local_pumas:               # UTEP fork (was H4_south_florida)
+    rule: "the El Paso County PUMA list (el_paso_pumas) in codes.json equals the live bundle's. A changed list
+           (e.g. 2030 PUMAs) holds until the new list is checked. A live bundle without the list passes with a note"
     template: gate-hold
     test: "drop one PUMA from the candidate's list (re-signed)"
   H5_cell_rules:
