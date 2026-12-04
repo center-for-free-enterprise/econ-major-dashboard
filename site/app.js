@@ -483,8 +483,13 @@
       '> Full-time workers only</label></div>' +
       '<div class="cards">' + cards.join('') + '</div>' +
       '<div class="notes"><p>' + DEFS.local + '</p><p>El Paso means El Paso County: the ' +
-      D.codes.el_paso_pumas.length + ' Census areas (PUMAs) that lie entirely within the county. El Paso samples are small, so ' +
-      'this panel opens with graduate degrees and part-time workers included; narrower settings often show “not enough data”.</p>' +
+      D.codes.el_paso_pumas.length + ' Census areas (PUMAs) that lie entirely within the county. ' +
+      (D.local[k].el_paso.economics.hidden
+        ? 'With these settings, only ' + D.local[k].el_paso.economics.n + ' El Paso residents with an economics degree answered ' +
+          'the Census survey over five years, too few to report. For economics, Texas is the comparison to use. '
+        : '') +
+      'This panel opens with graduate degrees and part-time workers included because El Paso samples are small; ' +
+      'narrower settings show fewer majors.</p>' +
       '<p>Data: U.S. Census Bureau, American Community Survey ' +
       yearsText(D.manifest.years.other) + '. Our calculations. Pay in ' + dollarYear() + ' dollars.</p></div>';
   }
@@ -541,8 +546,9 @@
     var h = '';
     if (full) {
       document.body.className = 'full';
-      document.body.insertAdjacentHTML('afterbegin', '<header class="brandbar"><div><span>THE UNIVERSITY OF TEXAS AT EL PASO</span>' +
-        '<span>Center for Free Enterprise · Woody L. Hunt College of Business</span></div></header>');
+      document.body.insertAdjacentHTML('afterbegin', '<header class="brandbar"><div><a href="' + C4FE + '">' +
+        '<img src="c4fe-logo-reverse.png" width="171" height="64" alt="UTEP Center for Free Enterprise, Woody L. Hunt College of Business"></a>' +
+        '</div></header>');
       h += '<div class="intro"><span class="rule"></span><span class="kicker">Choosing a major</span>' +
         '<h1>How does your major compare with economics?</h1><p class="lede">Choose a major to compare pay, employment, and common jobs ' +
         'with economics and with graduates across all majors. Then explore what might explain the differences.</p>' +
