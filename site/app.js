@@ -16,7 +16,7 @@
     samejob: 'In the same job, who earns more?',
     cause: 'Is it the major, or the students who choose it?',
     rank: 'How the majors rank',
-    local: 'Pay in Florida and South Florida'
+    local: 'Pay in Texas and El Paso'
   };
   var MEASURES = [
     { key: 'pay_early', name: 'Pay, early career', note: 'ages 22–27' },   // early before mid (instructor 2026-10-26)
@@ -44,10 +44,12 @@
   };
   var NYFED = 'https://www.newyorkfed.org/research/college-labor-market';
   var JK = 'https://www.census.gov/library/publications/2011/acs/acs-14.html';   // Julian and Kominski (2011), instructor-confirmed
+  var ORIGINAL = 'https://github.com/bryanpcutsinger/econ-major-dashboard';   // UTEP fork
+  var C4FE = 'https://www.utep.edu/business/c4fe/';
   var BLEEMER = 'https://doi.org/10.1257/app.20200447';   // Bleemer and Mehta (2022), AEJ: Applied; Zotero XTC9VCJ5; text approved 2026-10-26
 
   var state = { major: '', t: 0, jobList: 'mine', jobGrad: false, rankGrad: false, rankFull: true,
-                localGrad: false, localFull: true, lifeGrad: false };
+                localGrad: true, localFull: false, lifeGrad: false };   // UTEP fork: local panel opens on the pooled setting (larger El Paso samples)
   var D = {}, majors = [], panels = [], full = false;
 
   // ---------- helpers ----------
@@ -463,7 +465,7 @@
   // ---------- panel 5: local ----------
   function renderLocal() {
     var pick = realPick(), k = 'grad=' + (state.localGrad ? 1 : 0) + '|fulltime=' + (state.localFull ? 1 : 0), cards = [];
-    [['florida', 'Living in Florida'], ['south_florida', 'Living in South Florida']].forEach(function (pair) {
+    [['texas', 'Living in Texas'], ['el_paso', 'Living in El Paso']].forEach(function (pair) {
       var a = D.local[k][pair[0]], tag = 'local|' + pair[0];
       var line = function (cls, name, c, t) {
         return '<span class="line"><b class="' + cls + '">' + esc(name) + '</b> ' +
@@ -480,9 +482,10 @@
       '<label class="check"><input type="checkbox" id="local-full" data-act="localFull"' + (state.localFull ? ' checked' : '') +
       '> Full-time workers only</label></div>' +
       '<div class="cards">' + cards.join('') + '</div>' +
-      '<div class="notes"><p>' + DEFS.local + '</p><p>South Florida includes Miami-Dade, Broward, and Palm Beach counties. We use the ' +
-      D.codes.south_florida_pumas.length + ' Census areas (PUMAs) entirely within those counties. One area that combines Monroe County ' +
-      'with part of Miami-Dade is excluded.</p><p>Data: U.S. Census Bureau, American Community Survey ' +
+      '<div class="notes"><p>' + DEFS.local + '</p><p>El Paso means El Paso County: the ' +
+      D.codes.el_paso_pumas.length + ' Census areas (PUMAs) that lie entirely within the county. El Paso samples are small, so ' +
+      'this panel opens with graduate degrees and part-time workers included; narrower settings often show “not enough data”.</p>' +
+      '<p>Data: U.S. Census Bureau, American Community Survey ' +
       yearsText(D.manifest.years.other) + '. Our calculations. Pay in ' + dollarYear() + ' dollars.</p></div>';
   }
 
@@ -529,12 +532,17 @@
       yearsText(D.manifest.years.rank) + ' and ' + yearsText(D.manifest.years.other) + '.' + lc + '</p>' +
       '<p>Our calculations, following the methods of the New York Fed and Holian and Chiu (2026), and adapted from Bartsch (2026). ' +
       'Majors are our own grouping of Census degree codes into the New York Fed’s 73 majors; job names are the Census Bureau’s.</p>' +
-      '<p class="links"><a href="' + NYFED + '">New York Fed: The Labor Market for Recent College Graduates</a></p></div>';
+      '<p class="links"><a href="' + NYFED + '">New York Fed: The Labor Market for Recent College Graduates</a></p>' +
+      '<p class="credit">Adapted, with permission, from the dashboard Bryan Cutsinger built for his principles course at Florida Atlantic University ' +
+      '(<a href="' + ORIGINAL + '">original code</a>). Texas and El Paso version by the <a href="' + C4FE + '">Center for Free Enterprise</a>, ' +
+      'Woody L. Hunt College of Business, The University of Texas at El Paso.</p></div>';
   }
   function shell() {
     var h = '';
     if (full) {
       document.body.className = 'full';
+      document.body.insertAdjacentHTML('afterbegin', '<header class="brandbar"><div><span>THE UNIVERSITY OF TEXAS AT EL PASO</span>' +
+        '<span>Center for Free Enterprise · Woody L. Hunt College of Business</span></div></header>');
       h += '<div class="intro"><span class="rule"></span><span class="kicker">Choosing a major</span>' +
         '<h1>How does your major compare with economics?</h1><p class="lede">Choose a major to compare pay, employment, and common jobs ' +
         'with economics and with graduates across all majors. Then explore what might explain the differences.</p>' +
@@ -699,7 +707,7 @@
         : D.compare ? Object.keys(D.compare.measures.pay_mid.by_major)
         : D.same_occupation ? Object.keys(D.same_occupation['grad=0'])
         : D.lifetime ? Object.keys(D.lifetime['grad=0'].by_major)
-        : Object.keys(D.local['grad=0|fulltime=1'].florida.by_major);
+        : Object.keys(D.local['grad=0|fulltime=1'].texas.by_major);
       majors = src.filter(function (x) { return x !== ECON; }).sort();
       var o = null;
       try { localStorage.removeItem(KEY); } catch (e) { /* drop a pick kept by the 2026-10-25 page */ }

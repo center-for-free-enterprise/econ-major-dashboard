@@ -1,3 +1,24 @@
+# UTEP fork: Texas and El Paso
+
+This fork of [bryanpcutsinger/econ-major-dashboard](https://github.com/bryanpcutsinger/econ-major-dashboard),
+adapted with the author's permission, is maintained by the Center for Free Enterprise (C4FE), Woody L. Hunt College of
+Business, UTEP. What changed:
+
+- **Local panel:** Texas and El Paso County (PUMAs fully inside county 48141) replace Florida and South Florida.
+  Built by `scripts/build_local_tx.py`, which reuses `local()` from `build_acs5_panels.py` unchanged, on the Texas and
+  New Mexico 5-year PUMS state files. Run it with the **local-build** workflow (Actions tab, manual). It writes a new
+  bundle (the live bundle with `local.json` and `codes.json` replaced) and points `data/current.json` at it.
+  `output/checks/local-tx-diagnostics.json` also reports a Paso del Norte area (El Paso + Dona Ana County, NM)
+  as a fallback; it is not shown on the page.
+- **Default setting:** the local panel opens with graduate degrees and part-time workers included (bigger El Paso samples).
+- **Branding:** UTEP 2026 Visual Brand Guide colors and fonts (Inter / Inter Tight).
+- **Unchanged:** every national panel (side by side, lifetime, same job, rank, cause) uses the upstream bundle as published.
+
+Note: a full rebuild with the upstream `data-check` workflow still produces the Florida local panel; run
+**local-build** after it.
+
+---
+
 # Explore your major, next to economics
 
 A self-updating dashboard for ECO 2023 (Principles of Microeconomics, FAU): how a

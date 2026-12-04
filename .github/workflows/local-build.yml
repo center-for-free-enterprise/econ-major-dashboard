@@ -1,0 +1,61 @@
+# UTEP fork: build the Texas / El Paso local panel (scripts/build_local_tx.py) and publish it as a new bundle.
+# Downloads only the Texas and New Mexico 5-year PUMS state files (~0.4 GB) and the 2020 tract -> PUMA file.
+name: local-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Commit the new bundle to main (off = build and report only)"
+        type: boolean
+        default: true
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  local-tx:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Python packages (hashed lockfile)
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes --only-binary=:all: -r requirements.lock
+      - name: Download Census inputs
+        run: |
+          PY="$RUNNER_TEMP/venv/bin/python"
+          ID=$($PY -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.acs5_id)')
+          B5=$($PY -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.b5)')
+          TP=$($PY -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.tract_puma)')
+          TU=$($PY -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.urls[V.tract_puma])')
+          mkdir -p "raw/$ID" "$(dirname "$TP")"
+          for st in tx nm; do
+            curl -fsSL --retry 3 -o "raw/$ID/csv_p$st.zip" "https://www2.census.gov/programs-surveys/acs/data/pums/$B5/5-Year/csv_p$st.zip"
+          done
+          curl -fsSL --retry 3 -o "$TP" "$TU"
+          ls -la "raw/$ID" "$(dirname "$TP")" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Build the local panel
+        run: |
+          "$RUNNER_TEMP/venv/bin/python" scripts/build_local_tx.py | tee "$RUNNER_TEMP/out.md"
+          sed -n '/^### /,$p' "$RUNNER_TEMP/out.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the new bundle
+        if: inputs.publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data output/checks/local-tx-diagnostics.json
+          git commit -m "Local panel (Texas, El Paso): $(python3 -c 'import json; print(json.load(open("data/current.json"))["bundle"])')"
+          git push || { git pull --rebase && git push; }
