@@ -1,4 +1,4 @@
-# UTEP fork: Texas and El Paso
+# UTEP fork: Texas
 
 This fork of [bryanpcutsinger/econ-major-dashboard](https://github.com/bryanpcutsinger/econ-major-dashboard),
 adapted with the author's permission, is maintained by the Center for Free Enterprise (C4FE), Woody L. Hunt College of
@@ -10,12 +10,19 @@ Business, UTEP. What changed:
   bundle (the live bundle with `local.json` and `codes.json` replaced) and points `data/current.json` at it.
   `output/checks/local-tx-diagnostics.json` also reports a Paso del Norte area (El Paso + Dona Ana County, NM)
   as a fallback; it is not shown on the page.
-- **Default setting:** the local panel opens with graduate degrees and part-time workers included (bigger El Paso samples).
+- **Page shows Texas only:** El Paso samples by major are too small (at most 7 of 73 majors reportable; economics never),
+  so the page shows the Texas card plus an El Paso County all-majors reference figure. The bundle still holds the
+  El Paso by-major cells. The local panel opens on bachelor's only, full-time, like the national pay ranks.
+- **Wording:** economics stays the subject of every comparison, but verdicts state a direction (higher / similar /
+  lower) instead of better / about the same / worse. The data labels and the 90% margin-of-error test are unchanged
+  (`verdictText()` in `site/app.js`).
+- **Root redirect and 404:** `index.html` at the repo root sends visitors to `site/`; `404.html` is a branded not-found page.
 - **Branding:** UTEP 2026 Visual Brand Guide colors and fonts (Inter / Inter Tight).
 - **Unchanged:** every national panel (side by side, lifetime, same job, rank, cause) uses the upstream bundle as published.
 
 Note: a full rebuild with the upstream `data-check` workflow still produces the Florida local panel; run
-**local-build** after it.
+**local-build** after it. `data-check` is manual-only here; do not arm its monthly schedule (commented out upstream)
+without adding a local-build step, or the Florida panel will return automatically.
 
 ---
 

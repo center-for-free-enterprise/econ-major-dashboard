@@ -11,12 +11,12 @@
   var FILES = { compare: ['compare'], lifetime: ['lifetime'], samejob: ['same_occupation'], cause: ['same_occupation'],
                 rank: ['rank'], local: ['local', 'codes'] };
   var TITLES = {
-    compare: 'Your major and economics, side by side',
+    compare: 'Economics and your major, side by side',
     lifetime: 'Earnings over a working life',
     samejob: 'In the same job, who earns more?',
     cause: 'Is it the major, or the students who choose it?',
     rank: 'How the majors rank',
-    local: 'Pay in Texas and El Paso'
+    local: 'Pay in Texas'
   };
   var MEASURES = [
     { key: 'pay_early', name: 'Pay, early career', note: 'ages 22–27' },   // early before mid (instructor 2026-10-26)
@@ -49,7 +49,7 @@
   var BLEEMER = 'https://doi.org/10.1257/app.20200447';   // Bleemer and Mehta (2022), AEJ: Applied; Zotero XTC9VCJ5; text approved 2026-10-26
 
   var state = { major: '', t: 0, jobList: 'mine', jobGrad: false, rankGrad: false, rankFull: true,
-                localGrad: true, localFull: false, lifeGrad: false };   // UTEP fork: local panel opens on the pooled setting (larger El Paso samples)
+                localGrad: false, localFull: true, lifeGrad: false };   // UTEP fork: Texas only, so the local panel opens on the same setting as the national pay ranks
   var D = {}, majors = [], panels = [], full = false;
 
   // ---------- helpers ----------
@@ -75,6 +75,29 @@
   // Hover (or tap) tooltip text for a chart element; lines joined by '\n' (instructor 2026-10-26: every chart interactive)
   function tip(lines) { return ' data-tip="' + esc(lines.filter(Boolean).join('\n')) + '"'; }
   function verdictWord(lab) { return lab === null || lab === undefined ? null : lab; }
+  // UTEP fork: display words for a verdict. The data keep Bryan's labels (better / about the same / worse, with economics
+  // as the subject and the same 90% margin-of-error test); the page states the direction instead of a judgment.
+  // Pay: better = higher. Unemployment and underemployment: better = lower.
+  function verdictText(lab, kind) {
+    if (!lab) { return null; }
+    if (lab === 'about the same') { return 'similar'; }
+    return (lab === 'better') === (kind === 'pay') ? 'higher' : 'lower';
+  }
+  var PHRASE = { pay_early: 'early-career pay', pay_mid: 'mid-career pay', unemployment: 'unemployment', underemployment: 'underemployment' };
+  function listText(a) { return a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ', and ' + a[a.length - 1]; }
+  // "economics majors have higher mid-career pay and lower underemployment. Unemployment is similar."
+  function summaryText(diff, sim, other) {
+    if (!diff.length && !sim.length) { return ''; }
+    if (!diff.length) {
+      return 'economics majors and ' + esc(other) + ' are similar on ' + (sim.length === 4 ? 'all four measures' : plural(sim.length, 'measure')) + '.';
+    }
+    var s = 'economics majors have ' + listText(diff) + '.';
+    if (sim.length) {
+      var t = listText(sim);
+      s += ' ' + t.charAt(0).toUpperCase() + t.slice(1) + (sim.length > 1 ? ' are' : ' is') + ' similar.';
+    }
+    return s;
+  }
 
   // Tick values for an axis from lo to hi (about n steps of 1, 2, 2.5, or 5 times a power of ten)
   function niceTicks(lo, hi, n) {
@@ -130,14 +153,15 @@
   // ---------- panel 1: side by side ----------
   function renderCompare() {
     var pick = realPick(), otherName = pick ? pick + ' majors' : 'all majors';
-    var counts = { better: 0, 'about the same': 0, worse: 0 }, na = 0, figs = [], trows = [], mid = null;
+    var na = 0, diff = [], sim = [], figs = [], trows = [], mid = null;
     MEASURES.forEach(function (ms) {
       var m = D.compare.measures[ms.key], kind = m.kind;
       var rows = [{ cls: 'econ', name: ECON, cell: m.economics }];
       if (pick) { rows.push({ cls: 'major', name: pick, cell: m.by_major[pick].major }); }
       rows.push({ cls: 'all', name: 'All majors', cell: m.all });
       var lab = verdictWord((pick ? m.by_major[pick].econ_vs_major : m.econ_vs_all).label);
-      if (lab) { counts[lab] += 1; } else { na += 1; }
+      var vt = verdictText(lab, kind);
+      if (!lab) { na += 1; } else if (vt === 'similar') { sim.push(PHRASE[ms.key]); } else { diff.push(vt + ' ' + PHRASE[ms.key]); }
       if (ms.key === 'pay_mid') { mid = { lab: lab, e: m.economics, o: pick ? m.by_major[pick].major : m.all }; }
       // one axis per measure for every major, so bars keep their scale when the major changes
       var mx = Math.max(val(kind, m.all), val(kind, m.economics));
@@ -163,33 +187,33 @@
         return '<div class="brow"' + tip(t) + '><span class="bar-name ' + r.cls + '">' + esc(r.name) + '</span><span class="bcell">' +
                gridHtml(axis) + cell + '</span></div>';
       }).join('');
-      var verdict = lab ? 'Economics vs ' + esc(otherName) + ': ' + lab : 'Not enough data to compare';
+      var verdict = lab ? 'Economics vs ' + esc(otherName) + ': ' + vt : 'Not enough data to compare';
       figs.push('<figure role="group" aria-label="' + esc(ms.name + '. ' + verdict) + '"><figcaption><span class="cap-top"><b>' +
                 ms.name + '</b><span>' + ms.note + '</span></span><span class="verdict' + (lab === 'better' ? ' better' : '') +
                 '">' + verdict + '</span></figcaption><div class="bars" aria-hidden="true">' + bars +
                 '<div class="brow"><span></span><span class="ticks">' + tickHtml(kind, axis) + '</span></div></div></figure>');
       trows.push([ms.name + ' (' + ms.note + ')', withMoe(kind, m.economics, ms.key + '|econ')]
         .concat(pick ? [withMoe(kind, m.by_major[pick].major, ms.key + '|major')] : [])
-        .concat([withMoe(kind, m.all, ms.key + '|all'), lab || 'not enough data']));
+        .concat([withMoe(kind, m.all, ms.key + '|all'), vt || 'not enough data']));
     });
 
-    var line = countLine(counts, 'measure', { better: 'better on', same: 'about the same on', worse: 'worse on' });
+    var line = summaryText(diff, sim, otherName);
     var naLine = na ? ' There is not enough data on ' + plural(na, 'measure') + '.' : '';
     var head, sub;
     if (pick) {
-      head = 'Compared with ' + esc(pick) + ', economics does ' + line + '.' + naLine;
+      head = 'Compared with ' + esc(pick) + ' majors, ' + line + naLine;
     } else if (state.major === ECON) {
-      head = 'You picked economics. Compared with all majors, it does ' + line + '.' + naLine;
+      head = 'You picked economics. Compared with all majors, ' + line + naLine;
     } else {
       head = state.major === UNDECIDED ? 'Undecided? Start here: economics compared with all majors.'
-        : 'Pick a major to compare it with economics.';
+        : 'Choose a major to see it next to economics.';
     }
     sub = midLine(mid, otherName);
-    if (!pick && state.major !== ECON) { sub = 'These charts compare economics with all majors: economics does ' + line + '. ' + sub; }
+    if (!pick && state.major !== ECON) { sub = 'These charts compare economics with all majors: ' + line + ' ' + sub; }
     var y = yearsText(D.manifest.years.rank);
     return '<div class="headline"><strong>' + head + '</strong><span>' + sub + '</span></div>' +
       '<div class="metrics">' + figs.join('') + '</div>' +
-      '<p class="notes">“About the same” means the difference falls within the 90% margin of error. The data do not show a clear difference between the groups.</p>' +
+      '<p class="notes">“Similar” means the difference falls within the 90% margin of error. The data do not show a clear difference between the groups.</p>' +
       table('table-compare', 'Economics, ' + esc(pick || 'all majors') + ', and all majors, with 90% margins of error',
             ['Measure', 'Economics'].concat(pick ? [esc(pick)] : []).concat(['All majors', 'Economics vs ' + esc(otherName)]), trows) +
       '<div class="notes"><p>' + DEFS.compare + '</p><p>Data: U.S. Census Bureau, American Community Survey ' + y +
@@ -218,7 +242,7 @@
   function jobCounts(c, n) {
     var parts = [];
     if (c.better) { parts.push('more in ' + c.better); }
-    if (c['about the same']) { parts.push('about the same in ' + c['about the same']); }
+    if (c['about the same']) { parts.push('about the same in ' + c['about the same']); }   // descriptive already: kept
     if (c.worse) { parts.push('less in ' + c.worse); }
     if (!parts.length) { return ''; }
     parts[0] += ' of these ' + n + ' jobs';
@@ -270,7 +294,7 @@
         h += '<div class="job" role="listitem"><div><div class="job-name">' + esc(r.label) + '</div><div class="job-vals">' +
           '<b class="econ">Economics <span data-v="job|' + r.occp + '|econ">' + money(r.economics.median) + '</span></b>' +
           (pick ? ' · <b class="major">' + esc(pick) + ' <span data-v="job|' + r.occp + '|major">' + money(r.major.median) + '</span></b>' : '') +
-          ' · Everyone <span data-v="job|' + r.occp + '|all">' + money(r.all.median) + '</span> · economics: ' + lab + '</div></div>' +
+          ' · Everyone <span data-v="job|' + r.occp + '|all">' + money(r.all.median) + '</span> · economics: ' + verdictText(lab, 'pay') + '</div></div>' +
           '<div class="dots" aria-hidden="true"' + tip([r.label, 'Economics majors: ' + money(r.economics.median) + ' (± ' + moneyMoe(r.economics.moe) + ')',
             pick ? (r.major.hidden ? pick + ' majors: not enough data' : pick + ' majors: ' + money(r.major.median) + ' (± ' + moneyMoe(r.major.moe) + ')') : '',
             'Everyone in the job: ' + money(r.all.median)]) + '>' + gridHtml(axis) + '<span class="all-line" style="left:' + x(r.all.median) + '%"></span>' +
@@ -294,7 +318,7 @@
       rows.map(function (r) {
         return [esc(r.label), (100 * r.major_share.share).toFixed(1) + '%', withMoe('pay', r.economics, 'job|' + r.occp + '|econ')]
           .concat(pick ? [withMoe('pay', r.major, 'job|' + r.occp + '|major')] : [])
-          .concat([withMoe('pay', r.all, 'job|' + r.occp + '|all'), r[L.dk].label || 'not enough data']);
+          .concat([withMoe('pay', r.all, 'job|' + r.occp + '|all'), verdictText(r[L.dk].label, 'pay') || 'not enough data']);
       }));
     h += '<div class="notes"><p>Comparing people in the same job helps account for differences in the jobs graduates choose. ' +
       'People in the same job can still differ in experience, employer, and hours worked. A pay gap here does not show that the major caused it.</p>' +
@@ -403,7 +427,7 @@
       head = 'Estimated lifetime earnings are about ' + millions(L.economics.total) + ' for economics majors and about ' +
         millions((pick ? L.by_major[pick].major : L.all_bachelors).total) + ' for ' + esc(other) + '.';
     }
-    var verdict = vs.label ? 'Economics vs ' + esc(other) + ': ' + vs.label : 'Not enough data to compare';
+    var verdict = vs.label ? 'Economics vs ' + esc(other) + ': ' + verdictText(vs.label, 'pay') : 'Not enough data to compare';
     var sub = !vs.label ? '' : vs.label === 'about the same' ? 'The difference falls within the margin of error, so the data do not show a clear gap.'
       : 'That is a gap of about ' + millions(Math.abs(vs.d)) + ' over a working life.';
     var trows = groups.map(function (g) {
@@ -463,33 +487,32 @@
   }
 
   // ---------- panel 5: local ----------
+  // UTEP fork: Texas only. El Paso samples by major are too small (7 of 73 majors at most; economics never), so El Paso
+  // appears only as an all-majors reference figure, which has thousands of respondents.
   function renderLocal() {
     var pick = realPick(), k = 'grad=' + (state.localGrad ? 1 : 0) + '|fulltime=' + (state.localFull ? 1 : 0), cards = [];
-    [['texas', 'Living in Texas'], ['el_paso', 'Living in El Paso']].forEach(function (pair) {
-      var a = D.local[k][pair[0]], tag = 'local|' + pair[0];
-      var line = function (cls, name, c, t) {
-        return '<span class="line"><b class="' + cls + '">' + esc(name) + '</b> ' +
-          (c && !c.hidden ? '<span data-v="' + tag + '|' + t + '">' + money(c.median) + '</span>' : 'not enough data') + '</span>';
-      };
-      var lab = verdictWord((pick ? a.by_major[pick].econ_vs_major : a.econ_vs_all).label);
-      cards.push('<div class="card"><span class="what">' + pair[1] + '</span>' + line('econ', ECON, a.economics, 'econ') +
-        (pick ? line('major', pick, a.by_major[pick].major, 'major') : '') + line('all', 'All majors', a.all, 'all') +
-        '<span class="small">' + (lab ? 'Economics vs ' + esc(pick || 'all majors') + ': ' + lab : 'Not enough data to compare') + '</span></div>');
-    });
+    var a = D.local[k].texas, ep = D.local[k].el_paso.all;
+    var line = function (cls, name, c, t) {
+      return '<span class="line"><b class="' + cls + '">' + esc(name) + '</b> ' +
+        (c && !c.hidden ? '<span data-v="local|texas|' + t + '">' + money(c.median) + '</span>' : 'not enough data') + '</span>';
+    };
+    var lab = verdictWord((pick ? a.by_major[pick].econ_vs_major : a.econ_vs_all).label);
+    cards.push('<div class="card"><span class="what">Living in Texas</span>' + line('econ', ECON, a.economics, 'econ') +
+      (pick ? line('major', pick, a.by_major[pick].major, 'major') : '') + line('all', 'All majors', a.all, 'all') +
+      '<span class="small">' + (lab ? 'Economics vs ' + esc(pick || 'all majors') + ': ' + verdictText(lab, 'pay') : 'Not enough data to compare') + '</span></div>');
+    if (ep && !ep.hidden) {
+      cards.push('<div class="card"><span class="what">For reference: El Paso County</span>' +
+        '<span class="line"><b class="all">All majors</b> <span data-v="local|el_paso|all">' + money(ep.median) + '</span></span>' +
+        '<span class="small">Too few El Paso residents per major answered the Census survey to report individual majors.</span></div>');
+    }
     return '<div class="controls" role="group" aria-label="Who is counted">' +
       '<label class="check"><input type="checkbox" id="local-grad" data-act="localGrad"' + (state.localGrad ? ' checked' : '') +
       '> Include people with graduate degrees</label>' +
       '<label class="check"><input type="checkbox" id="local-full" data-act="localFull"' + (state.localFull ? ' checked' : '') +
       '> Full-time workers only</label></div>' +
       '<div class="cards">' + cards.join('') + '</div>' +
-      '<div class="notes"><p>' + DEFS.local + '</p><p>El Paso means El Paso County: the ' +
-      D.codes.el_paso_pumas.length + ' Census areas (PUMAs) that lie entirely within the county. ' +
-      (D.local[k].el_paso.economics.hidden
-        ? 'With these settings, only ' + D.local[k].el_paso.economics.n + ' El Paso residents with an economics degree answered ' +
-          'the Census survey over five years, too few to report. For economics, Texas is the comparison to use. '
-        : '') +
-      'This panel opens with graduate degrees and part-time workers included because El Paso samples are small; ' +
-      'narrower settings show fewer majors.</p>' +
+      '<div class="notes"><p>' + DEFS.local + '</p><p>El Paso County means the ' +
+      D.codes.el_paso_pumas.length + ' Census areas (PUMAs) that lie entirely within the county.</p>' +
       '<p>Data: U.S. Census Bureau, American Community Survey ' +
       yearsText(D.manifest.years.other) + '. Our calculations. Pay in ' + dollarYear() + ' dollars.</p></div>';
   }
@@ -502,7 +525,7 @@
       '<option value="' + ECON + '">' + ECON + '</option>' + majors.map(function (m) {
         return '<option value="' + esc(m) + '">' + esc(m) + '</option>';
       }).join('');
-    return '<div class="picker"><label for="pick-' + id + '">I plan to major in</label><select id="pick-' + id +
+    return '<div class="picker"><label for="pick-' + id + '">Compare economics with</label><select id="pick-' + id +
       '" class="major-pick">' + opts + '</select><span class="hint">All ' + (majors.length + 1) +
       ' majors available. Your selection applies throughout the page.</span></div>';
   }
@@ -539,7 +562,7 @@
       'Majors are our own grouping of Census degree codes into the New York Fed’s 73 majors; job names are the Census Bureau’s.</p>' +
       '<p class="links"><a href="' + NYFED + '">New York Fed: The Labor Market for Recent College Graduates</a></p>' +
       '<p class="credit">Adapted, with permission, from the dashboard Bryan Cutsinger built for his principles course at Florida Atlantic University ' +
-      '(<a href="' + ORIGINAL + '">original code</a>). Texas and El Paso version by the <a href="' + C4FE + '">Center for Free Enterprise</a>, ' +
+      '(<a href="' + ORIGINAL + '">original code</a>). UTEP version by the <a href="' + C4FE + '">Center for Free Enterprise</a>, ' +
       'Woody L. Hunt College of Business, The University of Texas at El Paso.</p></div>';
   }
   function shell() {
@@ -550,8 +573,8 @@
         '<img src="c4fe-logo-reverse.png" width="171" height="64" alt="UTEP Center for Free Enterprise, Woody L. Hunt College of Business"></a>' +
         '</div></header>');
       h += '<div class="intro"><span class="rule"></span><span class="kicker">Choosing a major</span>' +
-        '<h1>How does your major compare with economics?</h1><p class="lede">Choose a major to compare pay, employment, and common jobs ' +
-        'with economics and with graduates across all majors. Then explore what might explain the differences.</p>' +
+        '<h1>Thinking about economics?</h1><p class="lede">See how it compares with the major you’re considering: pay, employment, ' +
+        'and common jobs, next to graduates across all majors. Then explore what might explain the differences.</p>' +
         picker('top') + '</div>';
     }
     panels.forEach(function (p) {
