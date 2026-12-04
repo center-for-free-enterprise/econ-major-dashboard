@@ -29,5 +29,12 @@
   "kind": "rebuild",
   "previous": "2024-1yr_2020-24-5yr_6f8bddb5-542f98",
   "time": "2026-10-26T16:58:01Z"
+ },
+ {
+  "action": "publish",
+  "bundle": "2024-1yr_2020-24-5yr_6f8bddb5-txd061d0",
+  "kind": "local-tx",
+  "previous": "2024-1yr_2020-24-5yr_6f8bddb5-9f248b",
+  "time": "2026-12-04T17:30:37Z"
  }
 ]

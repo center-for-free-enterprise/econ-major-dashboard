@@ -1,0 +1,8532 @@
+{
+ "grad=0|fulltime=0": {
+  "el_paso": {
+   "all": {
+    "hidden": false,
+    "median": 60915.0,
+    "moe": 1330.43,
+    "n": 1955,
+    "reason": "",
+    "se": 808.77
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50273.69,
+      "moe": 17390.52,
+      "n": 78,
+      "reason": "n < 100",
+      "se": 10571.74
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 4,
+      "reason": "age mix"
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 77560.66,
+      "moe": 35450.12,
+      "n": 4,
+      "reason": "n < 100",
+      "se": 21550.22
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 77560.66,
+      "moe": 14048.78,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 8540.29
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 35750.18,
+      "moe": 6829.74,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 4151.82
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59662.05,
+      "moe": 143778.53,
+      "n": 3,
+      "reason": "n < 100",
+      "se": 87403.36
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54990.76,
+      "moe": 22957.16,
+      "n": 49,
+      "reason": "n < 100",
+      "se": 13955.72
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 86296.25,
+      "moe": 21875.01,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 13297.88
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 59819.79,
+      "moe": 6066.17,
+      "n": 226,
+      "reason": "",
+      "se": 3687.64
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 115744.38,
+      "moe": 28441.84,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 17289.87
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 40610.0,
+      "moe": 25519.5,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 15513.37
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 11863.56,
+      "n": 17,
+      "reason": "n < 100",
+      "se": 7211.89
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 40610.0,
+      "moe": 29340.92,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 17836.43
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68215.55,
+      "moe": 7375.48,
+      "n": 34,
+      "reason": "n < 100",
+      "se": 4483.57
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 80437.9,
+      "moe": 4280.37,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 2602.05
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78203.51,
+      "moe": 20846.99,
+      "n": 33,
+      "reason": "n < 100",
+      "se": 12672.94
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 57720.85,
+      "moe": 13422.62,
+      "n": 166,
+      "reason": "",
+      "se": 8159.64
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58656.82,
+      "moe": 3215.98,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 1955.0
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60869.26,
+      "moe": 8277.15,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 5031.7
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 44687.72,
+      "moe": 26346.06,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 16015.84
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78753.91,
+      "moe": 11837.38,
+      "n": 30,
+      "reason": "n < 100",
+      "se": 7195.97
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 52546.73,
+      "moe": 7129.75,
+      "n": 35,
+      "reason": "n < 100",
+      "se": 4334.2
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 70314.49,
+      "moe": 6263.58,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 3807.65
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 15964.62,
+      "n": 23,
+      "reason": "n < 100",
+      "se": 9704.93
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 73321.02,
+      "moe": 23942.99,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 14555.01
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 6,
+      "reason": "age mix"
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 36660.51,
+      "moe": 14227.74,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 8649.08
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 81220.0,
+      "moe": 11139.06,
+      "n": 40,
+      "reason": "n < 100",
+      "se": 6771.46
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 33583.04,
+      "moe": 16244.72,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 9875.21
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62562.81,
+      "moe": 21991.32,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 13368.59
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 56854.0,
+      "moe": 8814.0,
+      "n": 72,
+      "reason": "n < 100",
+      "se": 5358.06
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59662.05,
+      "moe": 8990.28,
+      "n": 89,
+      "reason": "n < 100",
+      "se": 5465.21
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 16983.49,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 10324.31
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 53625.26,
+      "moe": 10838.53,
+      "n": 36,
+      "reason": "n < 100",
+      "se": 6588.77
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 16467.66,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 10010.74
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 19355.61,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 11766.33
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64017.67,
+      "moe": 18873.19,
+      "n": 43,
+      "reason": "n < 100",
+      "se": 11473.06
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 56976.84,
+      "moe": 5075.77,
+      "n": 47,
+      "reason": "n < 100",
+      "se": 3085.58
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 87985.22,
+      "moe": 10066.22,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 6119.28
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 13556.94,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 8241.3
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 44687.72,
+      "moe": 23556.08,
+      "n": 45,
+      "reason": "n < 100",
+      "se": 14319.81
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 7996.86,
+      "n": 22,
+      "reason": "n < 100",
+      "se": 4861.31
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 57720.85,
+      "moe": 10863.64,
+      "n": 29,
+      "reason": "n < 100",
+      "se": 6604.04
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 39101.76,
+      "moe": 11115.86,
+      "n": 32,
+      "reason": "n < 100",
+      "se": 6757.36
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60328.42,
+      "moe": 34895.38,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 21213.0
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 89204.95,
+      "moe": 15570.98,
+      "n": 33,
+      "reason": "n < 100",
+      "se": 9465.64
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64797.19,
+      "moe": 34664.46,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 21072.62
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62945.5,
+      "moe": 5761.85,
+      "n": 27,
+      "reason": "n < 100",
+      "se": 3502.65
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 53625.26,
+      "moe": 23702.81,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 14409.0
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 40610.0,
+      "moe": 10304.43,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 6264.09
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 75765.05,
+      "moe": 42258.48,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 25689.05
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 72617.55,
+      "moe": 5432.24,
+      "n": 146,
+      "reason": "",
+      "se": 3302.27
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 42424.77,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 25790.13
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 4,
+      "reason": "age mix"
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 28890.58,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 17562.66
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54889.09,
+      "moe": 7763.1,
+      "n": 96,
+      "reason": "n < 100",
+      "se": 4719.21
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78203.51,
+      "moe": 55687.68,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 33852.69
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 56671.38,
+      "moe": 14200.97,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 8632.81
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 46536.4,
+      "moe": 16673.29,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 10135.74
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54379.76,
+      "moe": 3411.16,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 2073.65
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 4,
+      "reason": "age mix"
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 24331.6,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 14791.25
+     }
+    }
+   },
+   "econ_vs_all": {
+    "label": null
+   },
+   "economics": {
+    "hidden": true,
+    "median": 44687.72,
+    "moe": 26346.06,
+    "n": 14,
+    "reason": "n < 100",
+    "se": 16015.84
+   },
+   "majors_present": 70
+  },
+  "texas": {
+   "all": {
+    "hidden": false,
+    "median": 73321.02,
+    "moe": 169.95,
+    "n": 90118,
+    "reason": "",
+    "se": 103.31
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "d": 11425.35,
+      "label": "better",
+      "moe": 7034.85,
+      "se": 4276.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 79947.15,
+      "moe": 3347.18,
+      "n": 3174,
+      "reason": "",
+      "se": 2034.76
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "d": 7845.63,
+      "label": "about the same",
+      "moe": 10301.74,
+      "se": 6262.46
+     },
+     "major": {
+      "hidden": false,
+      "median": 83526.87,
+      "moe": 6276.46,
+      "n": 709,
+      "reason": "",
+      "se": 3815.48
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "d": -21685.64,
+      "label": "worse",
+      "moe": 14907.73,
+      "se": 9062.45
+     },
+     "major": {
+      "hidden": false,
+      "median": 112836.49,
+      "moe": 13702.72,
+      "n": 208,
+      "reason": "",
+      "se": 8329.92
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "d": 17909.6,
+      "label": "better",
+      "moe": 7093.09,
+      "se": 4311.91
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 5522.23,
+      "n": 840,
+      "reason": "",
+      "se": 3356.98
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "d": 23156.95,
+      "label": "better",
+      "moe": 7925.79,
+      "se": 4818.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 68215.55,
+      "moe": 5239.05,
+      "n": 542,
+      "reason": "",
+      "se": 3184.83
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "d": 28451.16,
+      "label": "better",
+      "moe": 8363.61,
+      "se": 5084.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 62945.5,
+      "moe": 3671.57,
+      "n": 289,
+      "reason": "",
+      "se": 2231.96
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "d": 13811.84,
+      "label": "better",
+      "moe": 8321.92,
+      "se": 5058.92
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 5902.12,
+      "n": 623,
+      "reason": "",
+      "se": 3587.91
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "d": 31692.41,
+      "label": "better",
+      "moe": 14829.04,
+      "se": 9014.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 59662.05,
+      "moe": 14166.04,
+      "n": 127,
+      "reason": "",
+      "se": 8611.58
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "d": 7583.02,
+      "label": "about the same",
+      "moe": 8542.0,
+      "se": 5192.7
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 4939.62,
+      "n": 220,
+      "reason": "",
+      "se": 3002.81
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "d": 20495.51,
+      "label": "better",
+      "moe": 7379.66,
+      "se": 4486.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 70876.99,
+      "moe": 2848.53,
+      "n": 2416,
+      "reason": "",
+      "se": 1731.63
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "d": -12333.32,
+      "label": "worse",
+      "moe": 9623.58,
+      "se": 5850.2
+     },
+     "major": {
+      "hidden": false,
+      "median": 103555.5,
+      "moe": 6512.67,
+      "n": 837,
+      "reason": "",
+      "se": 3959.07
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "d": 16198.32,
+      "label": "better",
+      "moe": 7412.51,
+      "se": 4506.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 75174.18,
+      "moe": 3065.32,
+      "n": 7139,
+      "reason": "",
+      "se": 1863.41
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "d": -42847.14,
+      "label": "worse",
+      "moe": 11151.08,
+      "se": 6778.77
+     },
+     "major": {
+      "hidden": false,
+      "median": 134063.16,
+      "moe": 9940.37,
+      "n": 823,
+      "reason": "",
+      "se": 6042.78
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "d": 14482.84,
+      "label": "better",
+      "moe": 8803.83,
+      "se": 5351.87
+     },
+     "major": {
+      "hidden": false,
+      "median": 76143.75,
+      "moe": 6415.42,
+      "n": 440,
+      "reason": "",
+      "se": 3899.95
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "d": -15228.75,
+      "label": "worse",
+      "moe": 7160.72,
+      "se": 4353.02
+     },
+     "major": {
+      "hidden": false,
+      "median": 106601.25,
+      "moe": 2982.37,
+      "n": 1017,
+      "reason": "",
+      "se": 1812.99
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "d": 24992.66,
+      "label": "better",
+      "moe": 7113.94,
+      "se": 4324.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 66116.61,
+      "moe": 3051.59,
+      "n": 1135,
+      "reason": "",
+      "se": 1855.07
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "d": 21105.64,
+      "label": "better",
+      "moe": 7497.96,
+      "se": 4558.03
+     },
+     "major": {
+      "hidden": false,
+      "median": 70052.25,
+      "moe": 3475.68,
+      "n": 2572,
+      "reason": "",
+      "se": 2112.87
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "d": -18322.87,
+      "label": "worse",
+      "moe": 8258.48,
+      "se": 5020.35
+     },
+     "major": {
+      "hidden": false,
+      "median": 109778.17,
+      "moe": 4207.53,
+      "n": 1025,
+      "reason": "",
+      "se": 2557.77
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "d": -18115.2,
+      "label": "worse",
+      "moe": 8010.42,
+      "se": 4869.56
+     },
+     "major": {
+      "hidden": false,
+      "median": 109484.91,
+      "moe": 3985.68,
+      "n": 2879,
+      "reason": "",
+      "se": 2422.91
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "d": -8327.15,
+      "label": "about the same",
+      "moe": 13010.91,
+      "se": 7909.37
+     },
+     "major": {
+      "hidden": false,
+      "median": 99699.65,
+      "moe": 11630.6,
+      "n": 270,
+      "reason": "",
+      "se": 7070.27
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "d": 24491.11,
+      "label": "better",
+      "moe": 7050.55,
+      "se": 4286.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 66821.5,
+      "moe": 1683.04,
+      "n": 2920,
+      "reason": "",
+      "se": 1023.13
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "d": 31710.45,
+      "label": "better",
+      "moe": 7124.73,
+      "se": 4331.14
+     },
+     "major": {
+      "hidden": false,
+      "median": 59662.05,
+      "moe": 2871.31,
+      "n": 290,
+      "reason": "",
+      "se": 1745.48
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "d": 9608.59,
+      "label": "better",
+      "moe": 8554.07,
+      "se": 5200.04
+     },
+     "major": {
+      "hidden": false,
+      "median": 81858.66,
+      "moe": 5331.61,
+      "n": 369,
+      "reason": "",
+      "se": 3241.1
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 91372.5,
+      "moe": 6566.18,
+      "n": 1629,
+      "reason": "",
+      "se": 3991.6
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "d": -24069.2,
+      "label": "worse",
+      "moe": 8156.43,
+      "se": 4958.31
+     },
+     "major": {
+      "hidden": false,
+      "median": 115441.7,
+      "moe": 6062.41,
+      "n": 1899,
+      "reason": "",
+      "se": 3685.36
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "d": 31493.67,
+      "label": "better",
+      "moe": 6477.81,
+      "se": 3937.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 59878.83,
+      "moe": 1764.4,
+      "n": 1857,
+      "reason": "",
+      "se": 1072.58
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "d": -4064.66,
+      "label": "about the same",
+      "moe": 10597.23,
+      "se": 6442.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 95433.5,
+      "moe": 7181.89,
+      "n": 948,
+      "reason": "",
+      "se": 4365.89
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "d": 30271.65,
+      "label": "better",
+      "moe": 6325.56,
+      "se": 3845.33
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 1919.57,
+      "n": 1755,
+      "reason": "",
+      "se": 1166.91
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "d": 14922.71,
+      "label": "better",
+      "moe": 9283.78,
+      "se": 5643.63
+     },
+     "major": {
+      "hidden": false,
+      "median": 76367.42,
+      "moe": 6924.29,
+      "n": 559,
+      "reason": "",
+      "se": 4209.29
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "d": 29406.81,
+      "label": "better",
+      "moe": 9353.55,
+      "se": 5686.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 61930.25,
+      "moe": 6793.39,
+      "n": 159,
+      "reason": "",
+      "se": 4129.72
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "d": 38899.0,
+      "label": "better",
+      "moe": 6778.04,
+      "se": 4120.39
+     },
+     "major": {
+      "hidden": false,
+      "median": 52473.5,
+      "moe": 2358.51,
+      "n": 698,
+      "reason": "",
+      "se": 1433.75
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "d": -9152.26,
+      "label": "worse",
+      "moe": 7124.6,
+      "se": 4331.07
+     },
+     "major": {
+      "hidden": false,
+      "median": 100509.75,
+      "moe": 3115.55,
+      "n": 2863,
+      "reason": "",
+      "se": 1893.95
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "d": 30457.5,
+      "label": "better",
+      "moe": 7250.37,
+      "se": 4407.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 2003.6,
+      "n": 1343,
+      "reason": "",
+      "se": 1217.99
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "d": 30457.5,
+      "label": "better",
+      "moe": 7415.88,
+      "se": 4508.14
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 3055.42,
+      "n": 551,
+      "reason": "",
+      "se": 1857.4
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "d": 13811.84,
+      "label": "better",
+      "moe": 7535.49,
+      "se": 4580.84
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 3212.93,
+      "n": 4640,
+      "reason": "",
+      "se": 1953.15
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "d": 31475.26,
+      "label": "better",
+      "moe": 6518.52,
+      "se": 3962.63
+     },
+     "major": {
+      "hidden": false,
+      "median": 59899.75,
+      "moe": 1399.83,
+      "n": 3009,
+      "reason": "",
+      "se": 850.96
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "d": -5076.25,
+      "label": "about the same",
+      "moe": 7575.79,
+      "se": 4605.34
+     },
+     "major": {
+      "hidden": false,
+      "median": 96448.75,
+      "moe": 4807.81,
+      "n": 942,
+      "reason": "",
+      "se": 2922.68
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "d": 25744.24,
+      "label": "better",
+      "moe": 8285.68,
+      "se": 5036.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 65628.26,
+      "moe": 4827.95,
+      "n": 141,
+      "reason": "",
+      "se": 2934.93
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "d": 16117.32,
+      "label": "better",
+      "moe": 11804.4,
+      "se": 7175.92
+     },
+     "major": {
+      "hidden": false,
+      "median": 75174.18,
+      "moe": 8211.13,
+      "n": 260,
+      "reason": "",
+      "se": 4991.57
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "d": 30457.5,
+      "label": "better",
+      "moe": 6641.65,
+      "se": 4037.48
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 1893.57,
+      "n": 1200,
+      "reason": "",
+      "se": 1151.11
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "d": 25381.25,
+      "label": "better",
+      "moe": 7341.73,
+      "se": 4463.06
+     },
+     "major": {
+      "hidden": false,
+      "median": 65991.25,
+      "moe": 2539.86,
+      "n": 1320,
+      "reason": "",
+      "se": 1543.99
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "d": -1512.87,
+      "label": "about the same",
+      "moe": 10563.48,
+      "se": 6421.57
+     },
+     "major": {
+      "hidden": false,
+      "median": 93844.21,
+      "moe": 8845.3,
+      "n": 564,
+      "reason": "",
+      "se": 5377.08
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "d": 1997.06,
+      "label": "about the same",
+      "moe": 7089.62,
+      "se": 4309.8
+     },
+     "major": {
+      "hidden": false,
+      "median": 89375.44,
+      "moe": 2652.97,
+      "n": 1866,
+      "reason": "",
+      "se": 1612.74
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "d": 29323.97,
+      "label": "better",
+      "moe": 6797.01,
+      "se": 4131.92
+     },
+     "major": {
+      "hidden": false,
+      "median": 62048.53,
+      "moe": 1630.15,
+      "n": 1103,
+      "reason": "",
+      "se": 990.97
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "d": 19796.57,
+      "label": "better",
+      "moe": 8578.59,
+      "se": 5214.95
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 6366.1,
+      "n": 750,
+      "reason": "",
+      "se": 3869.97
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "d": 17909.6,
+      "label": "better",
+      "moe": 7175.27,
+      "se": 4361.87
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 4402.09,
+      "n": 807,
+      "reason": "",
+      "se": 2676.04
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "d": 24161.57,
+      "label": "better",
+      "moe": 6721.93,
+      "se": 4086.28
+     },
+     "major": {
+      "hidden": false,
+      "median": 67210.93,
+      "moe": 538.2,
+      "n": 2727,
+      "reason": "",
+      "se": 327.17
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "d": 27692.5,
+      "label": "better",
+      "moe": 7288.26,
+      "se": 4430.55
+     },
+     "major": {
+      "hidden": false,
+      "median": 63680.0,
+      "moe": 3522.26,
+      "n": 1165,
+      "reason": "",
+      "se": 2141.19
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "d": 11941.4,
+      "label": "better",
+      "moe": 6593.68,
+      "se": 4008.32
+     },
+     "major": {
+      "hidden": false,
+      "median": 79431.1,
+      "moe": 3636.45,
+      "n": 2973,
+      "reason": "",
+      "se": 2210.61
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "d": 24377.68,
+      "label": "better",
+      "moe": 8338.88,
+      "se": 5069.23
+     },
+     "major": {
+      "hidden": false,
+      "median": 67006.5,
+      "moe": 4100.78,
+      "n": 884,
+      "reason": "",
+      "se": 2492.88
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "d": 13811.84,
+      "label": "better",
+      "moe": 7378.73,
+      "se": 4485.55
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 4694.15,
+      "n": 953,
+      "reason": "",
+      "se": 2853.58
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "d": -20792.15,
+      "label": "worse",
+      "moe": 8541.15,
+      "se": 5192.19
+     },
+     "major": {
+      "hidden": false,
+      "median": 112164.65,
+      "moe": 6470.07,
+      "n": 1876,
+      "reason": "",
+      "se": 3933.17
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "d": 18051.48,
+      "label": "better",
+      "moe": 8000.11,
+      "se": 4863.29
+     },
+     "major": {
+      "hidden": false,
+      "median": 73321.02,
+      "moe": 2866.48,
+      "n": 530,
+      "reason": "",
+      "se": 1742.54
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "d": 24340.92,
+      "label": "better",
+      "moe": 17755.31,
+      "se": 10793.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 67031.58,
+      "moe": 17080.14,
+      "n": 158,
+      "reason": "",
+      "se": 10383.06
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "d": 29926.88,
+      "label": "better",
+      "moe": 6468.07,
+      "se": 3931.96
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 2017.52,
+      "n": 1070,
+      "reason": "",
+      "se": 1226.46
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "d": -9174.87,
+      "label": "about the same",
+      "moe": 11265.96,
+      "se": 6848.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 100547.37,
+      "moe": 9562.58,
+      "n": 889,
+      "reason": "",
+      "se": 5813.12
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "d": 19926.12,
+      "label": "better",
+      "moe": 7505.83,
+      "se": 4562.81
+     },
+     "major": {
+      "hidden": false,
+      "median": 71363.96,
+      "moe": 2932.76,
+      "n": 889,
+      "reason": "",
+      "se": 1782.84
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "d": -6429.45,
+      "label": "about the same",
+      "moe": 11742.13,
+      "se": 7138.07
+     },
+     "major": {
+      "hidden": false,
+      "median": 97761.36,
+      "moe": 9767.52,
+      "n": 508,
+      "reason": "",
+      "se": 5937.7
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "d": 11941.4,
+      "label": "better",
+      "moe": 6476.86,
+      "se": 3937.3
+     },
+     "major": {
+      "hidden": false,
+      "median": 79431.1,
+      "moe": 1907.96,
+      "n": 4346,
+      "reason": "",
+      "se": 1159.85
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "d": 28404.3,
+      "label": "better",
+      "moe": 9546.59,
+      "se": 5803.4
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 7727.18,
+      "n": 206,
+      "reason": "",
+      "se": 4697.37
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "d": 30457.5,
+      "label": "better",
+      "moe": 6461.02,
+      "se": 3927.67
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 1342.22,
+      "n": 951,
+      "reason": "",
+      "se": 815.94
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "d": -775.62,
+      "label": "about the same",
+      "moe": 11576.03,
+      "se": 7037.1
+     },
+     "major": {
+      "hidden": false,
+      "median": 91651.27,
+      "moe": 10902.71,
+      "n": 155,
+      "reason": "",
+      "se": 6627.78
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "d": 19826.64,
+      "label": "better",
+      "moe": 15584.9,
+      "se": 9474.1
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 14633.33,
+      "n": 269,
+      "reason": "",
+      "se": 8895.64
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "d": 8498.87,
+      "label": "about the same",
+      "moe": 12237.22,
+      "se": 7439.04
+     },
+     "major": {
+      "hidden": false,
+      "median": 83250.5,
+      "moe": 8902.49,
+      "n": 222,
+      "reason": "",
+      "se": 5411.85
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "d": 13168.99,
+      "label": "better",
+      "moe": 7632.05,
+      "se": 4639.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 78203.51,
+      "moe": 2983.71,
+      "n": 1293,
+      "reason": "",
+      "se": 1813.81
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "d": 30271.65,
+      "label": "better",
+      "moe": 6564.85,
+      "se": 3990.79
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 734.47,
+      "n": 3139,
+      "reason": "",
+      "se": 446.48
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "d": 8891.83,
+      "label": "about the same",
+      "moe": 15080.21,
+      "se": 9167.3
+     },
+     "major": {
+      "hidden": false,
+      "median": 82672.28,
+      "moe": 12405.88,
+      "n": 187,
+      "reason": "",
+      "se": 7541.57
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "d": 30457.5,
+      "label": "better",
+      "moe": 7030.81,
+      "se": 4274.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 1593.04,
+      "n": 444,
+      "reason": "",
+      "se": 968.41
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "d": 36201.93,
+      "label": "better",
+      "moe": 6596.24,
+      "se": 4009.87
+     },
+     "major": {
+      "hidden": false,
+      "median": 54990.76,
+      "moe": 2557.0,
+      "n": 612,
+      "reason": "",
+      "se": 1554.41
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "d": 28422.16,
+      "label": "better",
+      "moe": 8134.59,
+      "se": 4945.04
+     },
+     "major": {
+      "hidden": false,
+      "median": 62945.5,
+      "moe": 4629.11,
+      "n": 914,
+      "reason": "",
+      "se": 2814.05
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "d": 36758.56,
+      "label": "better",
+      "moe": 8474.0,
+      "se": 5151.37
+     },
+     "major": {
+      "hidden": false,
+      "median": 54572.44,
+      "moe": 4973.93,
+      "n": 170,
+      "reason": "",
+      "se": 3023.67
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "d": 30151.98,
+      "label": "better",
+      "moe": 7049.84,
+      "se": 4285.62
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 2587.2,
+      "n": 404,
+      "reason": "",
+      "se": 1572.77
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "d": 25568.35,
+      "label": "better",
+      "moe": 7842.8,
+      "se": 4767.66
+     },
+     "major": {
+      "hidden": false,
+      "median": 65988.92,
+      "moe": 3620.97,
+      "n": 457,
+      "reason": "",
+      "se": 2201.2
+     }
+    }
+   },
+   "econ_vs_all": {
+    "d": 18051.48,
+    "label": "better",
+    "moe": 6514.25,
+    "se": 3960.03
+   },
+   "economics": {
+    "hidden": false,
+    "median": 91372.5,
+    "moe": 6566.18,
+    "n": 1629,
+    "reason": "",
+    "se": 3991.6
+   },
+   "majors_present": 73
+  }
+ },
+ "grad=0|fulltime=1": {
+  "el_paso": {
+   "all": {
+    "hidden": false,
+    "median": 62968.2,
+    "moe": 1981.6,
+    "n": 1706,
+    "reason": "",
+    "se": 1204.62
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61445.62,
+      "moe": 13998.67,
+      "n": 66,
+      "reason": "n < 100",
+      "se": 8509.83
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 4,
+      "reason": "age mix"
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 77560.66,
+      "moe": 36012.74,
+      "n": 3,
+      "reason": "n < 100",
+      "se": 21892.24
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 70401.22,
+      "moe": 14373.07,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 8737.43
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 35750.18,
+      "moe": 7299.06,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 4437.12
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58094.04,
+      "moe": 10914.41,
+      "n": 38,
+      "reason": "n < 100",
+      "se": 6634.9
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 86296.25,
+      "moe": 22320.88,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 13568.92
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 7903.47,
+      "n": 207,
+      "reason": "",
+      "se": 4804.54
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 115744.38,
+      "moe": 28957.94,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 17603.61
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 40610.0,
+      "moe": 24747.55,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 15044.1
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 13553.42,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 8239.16
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64017.67,
+      "moe": 25281.98,
+      "n": 13,
+      "reason": "n < 100",
+      "se": 15368.99
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68215.55,
+      "moe": 10744.82,
+      "n": 30,
+      "reason": "n < 100",
+      "se": 6531.81
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 80437.9,
+      "moe": 4379.38,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 2662.24
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78203.51,
+      "moe": 16837.02,
+      "n": 28,
+      "reason": "n < 100",
+      "se": 10235.27
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 6569.66,
+      "n": 148,
+      "reason": "",
+      "se": 3993.71
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58884.5,
+      "moe": 10153.82,
+      "n": 13,
+      "reason": "n < 100",
+      "se": 6172.53
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60869.26,
+      "moe": 6650.01,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 4042.56
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 44687.72,
+      "moe": 25702.65,
+      "n": 13,
+      "reason": "n < 100",
+      "se": 15624.71
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78753.91,
+      "moe": 15554.07,
+      "n": 28,
+      "reason": "n < 100",
+      "se": 9455.36
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 52546.73,
+      "moe": 12244.41,
+      "n": 31,
+      "reason": "n < 100",
+      "se": 7443.41
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 70314.49,
+      "moe": 6547.91,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 3980.49
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 53625.26,
+      "moe": 14837.64,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 9019.84
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 76367.42,
+      "moe": 28791.76,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 17502.59
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 5,
+      "reason": "age mix"
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 37780.92,
+      "moe": 2722.18,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 1654.82
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 75765.05,
+      "moe": 10142.52,
+      "n": 32,
+      "reason": "n < 100",
+      "se": 6165.67
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 47368.98,
+      "moe": 10437.97,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 6345.27
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64017.67,
+      "moe": 27307.06,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 16600.04
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61445.62,
+      "moe": 13276.31,
+      "n": 65,
+      "reason": "n < 100",
+      "se": 8070.71
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 4032.22,
+      "n": 75,
+      "reason": "n < 100",
+      "se": 2451.2
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 2132.65,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 1296.44
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 57434.8,
+      "moe": 11749.27,
+      "n": 29,
+      "reason": "n < 100",
+      "se": 7142.41
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 15474.56,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 9407.03
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78203.51,
+      "moe": 25605.46,
+      "n": 25,
+      "reason": "n < 100",
+      "se": 15565.63
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64017.67,
+      "moe": 18543.79,
+      "n": 43,
+      "reason": "n < 100",
+      "se": 11272.82
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 56976.84,
+      "moe": 6421.03,
+      "n": 41,
+      "reason": "n < 100",
+      "se": 3903.36
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 88299.83,
+      "moe": 9983.9,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 6069.24
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62945.5,
+      "moe": 27081.63,
+      "n": 17,
+      "reason": "n < 100",
+      "se": 16463.0
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61445.62,
+      "moe": 34948.37,
+      "n": 38,
+      "reason": "n < 100",
+      "se": 21245.21
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61100.85,
+      "moe": 6896.62,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 4192.47
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 63960.75,
+      "moe": 15611.04,
+      "n": 25,
+      "reason": "n < 100",
+      "se": 9489.99
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 39376.95,
+      "moe": 7820.44,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 4754.07
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71067.5,
+      "moe": 32653.35,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 19850.06
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 89204.95,
+      "moe": 14687.5,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 8928.57
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64797.19,
+      "moe": 35698.19,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 21701.03
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61445.62,
+      "moe": 7445.83,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 4526.34
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 53625.26,
+      "moe": 28761.97,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 17484.48
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 52473.5,
+      "moe": 19646.23,
+      "n": 13,
+      "reason": "n < 100",
+      "se": 11943.0
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 61969.65,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 37671.52
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 73980.94,
+      "moe": 10104.64,
+      "n": 130,
+      "reason": "",
+      "se": 6142.64
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 9677.05,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 5882.71
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 4,
+      "reason": "age mix"
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 17069.18,
+      "n": 25,
+      "reason": "n < 100",
+      "se": 10376.4
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 57720.85,
+      "moe": 6376.07,
+      "n": 82,
+      "reason": "n < 100",
+      "se": 3876.03
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 78203.51,
+      "moe": 54958.89,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 33409.66
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 56671.38,
+      "moe": 14489.08,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 8807.95
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 27804.82,
+      "n": 17,
+      "reason": "n < 100",
+      "se": 16902.62
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54379.76,
+      "moe": 2748.07,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 1670.56
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 65628.26,
+      "moe": 36105.34,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 21948.54
+     }
+    }
+   },
+   "econ_vs_all": {
+    "label": null
+   },
+   "economics": {
+    "hidden": true,
+    "median": 44687.72,
+    "moe": 25702.65,
+    "n": 13,
+    "reason": "n < 100",
+    "se": 15624.71
+   },
+   "majors_present": 70
+  },
+  "texas": {
+   "all": {
+    "hidden": false,
+    "median": 78203.51,
+    "moe": 618.23,
+    "n": 80575,
+    "reason": "",
+    "se": 375.82
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "d": 15558.61,
+      "label": "better",
+      "moe": 6697.49,
+      "se": 4071.42
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 1523.39,
+      "n": 2870,
+      "reason": "",
+      "se": 926.07
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "d": 12330.7,
+      "label": "better",
+      "moe": 7774.48,
+      "se": 4726.13
+     },
+     "major": {
+      "hidden": false,
+      "median": 87106.59,
+      "moe": 3604.56,
+      "n": 629,
+      "reason": "",
+      "se": 2191.22
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "d": -12743.8,
+      "label": "about the same",
+      "moe": 14447.22,
+      "se": 8782.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 112293.29,
+      "moe": 11474.93,
+      "n": 199,
+      "reason": "",
+      "se": 6975.64
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "d": 20637.84,
+      "label": "better",
+      "moe": 9274.99,
+      "se": 5638.29
+     },
+     "major": {
+      "hidden": false,
+      "median": 78710.25,
+      "moe": 5190.98,
+      "n": 776,
+      "reason": "",
+      "se": 3155.61
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "d": 27753.63,
+      "label": "better",
+      "moe": 9583.21,
+      "se": 5825.66
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 5334.36,
+      "n": 483,
+      "reason": "",
+      "se": 3242.77
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "d": 33569.09,
+      "label": "better",
+      "moe": 9126.66,
+      "se": 5548.12
+     },
+     "major": {
+      "hidden": false,
+      "median": 65628.26,
+      "moe": 6375.18,
+      "n": 252,
+      "reason": "",
+      "se": 3875.49
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "d": 18492.0,
+      "label": "better",
+      "moe": 7642.44,
+      "se": 4645.86
+     },
+     "major": {
+      "hidden": false,
+      "median": 80809.19,
+      "moe": 5357.51,
+      "n": 560,
+      "reason": "",
+      "se": 3256.85
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "d": 31107.65,
+      "label": "better",
+      "moe": 12502.83,
+      "se": 7600.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 68215.55,
+      "moe": 10072.4,
+      "n": 104,
+      "reason": "",
+      "se": 6123.04
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "d": 15558.61,
+      "label": "better",
+      "moe": 8477.66,
+      "se": 5153.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 4840.94,
+      "n": 200,
+      "reason": "",
+      "se": 2942.82
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "d": 26730.54,
+      "label": "better",
+      "moe": 7169.27,
+      "se": 4358.22
+     },
+     "major": {
+      "hidden": false,
+      "median": 72617.55,
+      "moe": 1774.85,
+      "n": 2139,
+      "reason": "",
+      "se": 1078.93
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "d": -8043.6,
+      "label": "about the same",
+      "moe": 15515.79,
+      "se": 9432.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 107391.69,
+      "moe": 11665.63,
+      "n": 791,
+      "reason": "",
+      "se": 7091.57
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "d": 20154.58,
+      "label": "better",
+      "moe": 6881.27,
+      "se": 4183.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 79189.5,
+      "moe": 1362.02,
+      "n": 6510,
+      "reason": "",
+      "se": 827.97
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "d": -39969.03,
+      "label": "worse",
+      "moe": 13417.25,
+      "se": 8156.39
+     },
+     "major": {
+      "hidden": false,
+      "median": 139609.2,
+      "moe": 12041.91,
+      "n": 780,
+      "reason": "",
+      "se": 7320.31
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "d": 18128.09,
+      "label": "better",
+      "moe": 8418.33,
+      "se": 5117.53
+     },
+     "major": {
+      "hidden": false,
+      "median": 81220.0,
+      "moe": 4778.78,
+      "n": 393,
+      "reason": "",
+      "se": 2905.04
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "d": -8043.6,
+      "label": "worse",
+      "moe": 7493.95,
+      "se": 4555.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 107391.69,
+      "moe": 3518.86,
+      "n": 963,
+      "reason": "",
+      "se": 2139.12
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "d": 25367.15,
+      "label": "better",
+      "moe": 7452.57,
+      "se": 4530.44
+     },
+     "major": {
+      "hidden": false,
+      "median": 73980.94,
+      "moe": 3942.31,
+      "n": 994,
+      "reason": "",
+      "se": 2396.54
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "d": 23786.25,
+      "label": "better",
+      "moe": 7289.43,
+      "se": 4431.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 75561.84,
+      "moe": 4262.14,
+      "n": 2263,
+      "reason": "",
+      "se": 2590.96
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "d": -12326.89,
+      "label": "worse",
+      "moe": 6693.16,
+      "se": 4068.79
+     },
+     "major": {
+      "hidden": false,
+      "median": 111677.5,
+      "moe": 2261.52,
+      "n": 957,
+      "reason": "",
+      "se": 1374.78
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "d": -12371.21,
+      "label": "worse",
+      "moe": 7587.29,
+      "se": 4612.34
+     },
+     "major": {
+      "hidden": false,
+      "median": 111719.3,
+      "moe": 2091.01,
+      "n": 2684,
+      "reason": "",
+      "se": 1271.13
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "d": -2176.91,
+      "label": "about the same",
+      "moe": 9703.07,
+      "se": 5898.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 7252.41,
+      "n": 255,
+      "reason": "",
+      "se": 4408.76
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "d": 30915.14,
+      "label": "better",
+      "moe": 7513.65,
+      "se": 4567.57
+     },
+     "major": {
+      "hidden": false,
+      "median": 68432.95,
+      "moe": 2888.92,
+      "n": 2684,
+      "reason": "",
+      "se": 1756.18
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "d": 38247.24,
+      "label": "better",
+      "moe": 7348.23,
+      "se": 4467.01
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 2450.71,
+      "n": 248,
+      "reason": "",
+      "se": 1489.79
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "d": 14221.14,
+      "label": "about the same",
+      "moe": 15364.51,
+      "se": 9340.13
+     },
+     "major": {
+      "hidden": false,
+      "median": 86023.86,
+      "moe": 12565.32,
+      "n": 331,
+      "reason": "",
+      "se": 7638.49
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 99430.18,
+      "moe": 6886.11,
+      "n": 1479,
+      "reason": "",
+      "se": 4186.09
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "d": -19976.01,
+      "label": "worse",
+      "moe": 7966.51,
+      "se": 4842.86
+     },
+     "major": {
+      "hidden": false,
+      "median": 119324.1,
+      "moe": 4632.03,
+      "n": 1773,
+      "reason": "",
+      "se": 2815.82
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "d": 37902.47,
+      "label": "better",
+      "moe": 6702.31,
+      "se": 4074.35
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 767.06,
+      "n": 1586,
+      "reason": "",
+      "se": 466.3
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "d": -146.41,
+      "label": "about the same",
+      "moe": 10104.48,
+      "se": 6142.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 99494.5,
+      "moe": 7358.03,
+      "n": 888,
+      "reason": "",
+      "se": 4472.97
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "d": 33719.83,
+      "label": "better",
+      "moe": 6697.79,
+      "se": 4071.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 65628.26,
+      "moe": 1903.28,
+      "n": 1513,
+      "reason": "",
+      "se": 1157.01
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "d": 15558.61,
+      "label": "better",
+      "moe": 9728.69,
+      "se": 5914.1
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 8841.53,
+      "n": 513,
+      "reason": "",
+      "se": 5374.79
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "d": 30144.41,
+      "label": "better",
+      "moe": 18507.07,
+      "se": 11250.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 17626.82,
+      "n": 138,
+      "reason": "",
+      "se": 10715.39
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "d": 41920.13,
+      "label": "better",
+      "moe": 8193.58,
+      "se": 4980.9
+     },
+     "major": {
+      "hidden": false,
+      "median": 57434.8,
+      "moe": 3672.38,
+      "n": 574,
+      "reason": "",
+      "se": 2232.45
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "d": -4505.16,
+      "label": "about the same",
+      "moe": 7124.27,
+      "se": 4330.86
+     },
+     "major": {
+      "hidden": false,
+      "median": 103871.44,
+      "moe": 3943.82,
+      "n": 2674,
+      "reason": "",
+      "se": 2397.46
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "d": 36379.89,
+      "label": "better",
+      "moe": 7546.46,
+      "se": 4587.51
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 2738.53,
+      "n": 1122,
+      "reason": "",
+      "se": 1664.76
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "d": 32935.23,
+      "label": "better",
+      "moe": 7652.63,
+      "se": 4652.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 66821.5,
+      "moe": 2687.53,
+      "n": 459,
+      "reason": "",
+      "se": 1633.76
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "d": 17472.67,
+      "label": "better",
+      "moe": 8433.26,
+      "se": 5126.6
+     },
+     "major": {
+      "hidden": false,
+      "median": 81875.14,
+      "moe": 4026.75,
+      "n": 4228,
+      "reason": "",
+      "se": 2447.87
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "d": 38247.24,
+      "label": "better",
+      "moe": 6899.47,
+      "se": 4194.2
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 426.79,
+      "n": 2635,
+      "reason": "",
+      "se": 259.45
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "d": -1199.28,
+      "label": "about the same",
+      "moe": 7192.58,
+      "se": 4372.39
+     },
+     "major": {
+      "hidden": false,
+      "median": 100547.37,
+      "moe": 3324.12,
+      "n": 882,
+      "reason": "",
+      "se": 2020.74
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "d": 32270.6,
+      "label": "better",
+      "moe": 8410.11,
+      "se": 5112.53
+     },
+     "major": {
+      "hidden": false,
+      "median": 67031.58,
+      "moe": 4556.28,
+      "n": 125,
+      "reason": "",
+      "se": 2769.78
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "d": 21140.08,
+      "label": "better",
+      "moe": 12124.86,
+      "se": 7370.73
+     },
+     "major": {
+      "hidden": false,
+      "median": 78203.51,
+      "moe": 8409.36,
+      "n": 231,
+      "reason": "",
+      "se": 5112.07
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "d": 33719.83,
+      "label": "better",
+      "moe": 7439.29,
+      "se": 4522.37
+     },
+     "major": {
+      "hidden": false,
+      "median": 65628.26,
+      "moe": 2894.52,
+      "n": 1049,
+      "reason": "",
+      "se": 1759.58
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "d": 32182.01,
+      "label": "better",
+      "moe": 7156.48,
+      "se": 4350.44
+     },
+     "major": {
+      "hidden": false,
+      "median": 67166.08,
+      "moe": 1922.68,
+      "n": 1192,
+      "reason": "",
+      "se": 1168.8
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "d": 2899.34,
+      "label": "about the same",
+      "moe": 9729.69,
+      "se": 5914.7
+     },
+     "major": {
+      "hidden": false,
+      "median": 96448.75,
+      "moe": 6813.13,
+      "n": 511,
+      "reason": "",
+      "se": 4141.72
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "d": 6994.73,
+      "label": "about the same",
+      "moe": 8303.2,
+      "se": 5047.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 92353.36,
+      "moe": 4297.48,
+      "n": 1742,
+      "reason": "",
+      "se": 2612.45
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "d": 36106.32,
+      "label": "better",
+      "moe": 7005.61,
+      "se": 4258.73
+     },
+     "major": {
+      "hidden": false,
+      "median": 63241.77,
+      "moe": 1114.43,
+      "n": 971,
+      "reason": "",
+      "se": 677.46
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "d": 20158.59,
+      "label": "better",
+      "moe": 9853.31,
+      "se": 5989.85
+     },
+     "major": {
+      "hidden": false,
+      "median": 79189.5,
+      "moe": 5901.86,
+      "n": 665,
+      "reason": "",
+      "se": 3587.76
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "d": 20737.0,
+      "label": "better",
+      "moe": 7251.82,
+      "se": 4408.4
+     },
+     "major": {
+      "hidden": false,
+      "median": 78710.25,
+      "moe": 4630.2,
+      "n": 721,
+      "reason": "",
+      "se": 2814.71
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "d": 28280.59,
+      "label": "better",
+      "moe": 7390.78,
+      "se": 4492.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 2958.6,
+      "n": 2398,
+      "reason": "",
+      "se": 1798.54
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "d": 32316.51,
+      "label": "better",
+      "moe": 6849.8,
+      "se": 4164.01
+     },
+     "major": {
+      "hidden": false,
+      "median": 67031.58,
+      "moe": 2202.82,
+      "n": 1027,
+      "reason": "",
+      "se": 1339.1
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "d": 13051.84,
+      "label": "better",
+      "moe": 7243.22,
+      "se": 4403.17
+     },
+     "major": {
+      "hidden": false,
+      "median": 86296.25,
+      "moe": 3010.29,
+      "n": 2619,
+      "reason": "",
+      "se": 1829.96
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "d": 28946.87,
+      "label": "better",
+      "moe": 7919.41,
+      "se": 4814.23
+     },
+     "major": {
+      "hidden": false,
+      "median": 70401.22,
+      "moe": 4374.86,
+      "n": 784,
+      "reason": "",
+      "se": 2659.49
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "d": 17474.25,
+      "label": "better",
+      "moe": 9697.42,
+      "se": 5895.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 81875.14,
+      "moe": 6058.65,
+      "n": 867,
+      "reason": "",
+      "se": 3683.07
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "d": -17965.54,
+      "label": "worse",
+      "moe": 8148.72,
+      "se": 4953.63
+     },
+     "major": {
+      "hidden": false,
+      "median": 117313.63,
+      "moe": 4778.86,
+      "n": 1769,
+      "reason": "",
+      "se": 2905.08
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "d": 23204.34,
+      "label": "better",
+      "moe": 8572.71,
+      "se": 5211.38
+     },
+     "major": {
+      "hidden": false,
+      "median": 76143.75,
+      "moe": 4970.74,
+      "n": 433,
+      "reason": "",
+      "se": 3021.73
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "d": 25885.19,
+      "label": "better",
+      "moe": 16230.32,
+      "se": 9866.46
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 13857.76,
+      "n": 132,
+      "reason": "",
+      "se": 8424.17
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "d": 36379.89,
+      "label": "better",
+      "moe": 6909.24,
+      "se": 4200.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 874.27,
+      "n": 922,
+      "reason": "",
+      "se": 531.47
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "d": -5781.55,
+      "label": "about the same",
+      "moe": 11763.05,
+      "se": 7150.79
+     },
+     "major": {
+      "hidden": false,
+      "median": 105093.46,
+      "moe": 9150.41,
+      "n": 814,
+      "reason": "",
+      "se": 5562.56
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "d": 26730.54,
+      "label": "better",
+      "moe": 7331.11,
+      "se": 4456.6
+     },
+     "major": {
+      "hidden": false,
+      "median": 72617.55,
+      "moe": 1996.4,
+      "n": 798,
+      "reason": "",
+      "se": 1213.61
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "d": 4895.79,
+      "label": "about the same",
+      "moe": 9471.09,
+      "se": 5757.5
+     },
+     "major": {
+      "hidden": false,
+      "median": 94452.3,
+      "moe": 7161.69,
+      "n": 425,
+      "reason": "",
+      "se": 4353.61
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "d": 15558.61,
+      "label": "better",
+      "moe": 6816.62,
+      "se": 4143.84
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 636.32,
+      "n": 3697,
+      "reason": "",
+      "se": 386.82
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "d": 26730.54,
+      "label": "better",
+      "moe": 12396.36,
+      "se": 7535.78
+     },
+     "major": {
+      "hidden": false,
+      "median": 72617.55,
+      "moe": 9814.36,
+      "n": 169,
+      "reason": "",
+      "se": 5966.18
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "d": 35590.71,
+      "label": "better",
+      "moe": 8104.77,
+      "se": 4926.91
+     },
+     "major": {
+      "hidden": false,
+      "median": 63960.75,
+      "moe": 3884.59,
+      "n": 766,
+      "reason": "",
+      "se": 2361.45
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "d": 6440.74,
+      "label": "about the same",
+      "moe": 23789.38,
+      "se": 14461.63
+     },
+     "major": {
+      "hidden": false,
+      "median": 92873.29,
+      "moe": 22097.26,
+      "n": 128,
+      "reason": "",
+      "se": 13432.98
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "d": 13606.06,
+      "label": "about the same",
+      "moe": 19251.05,
+      "se": 11702.76
+     },
+     "major": {
+      "hidden": false,
+      "median": 85541.19,
+      "moe": 17896.54,
+      "n": 232,
+      "reason": "",
+      "se": 10879.36
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "d": 13565.29,
+      "label": "better",
+      "moe": 10131.38,
+      "se": 6158.9
+     },
+     "major": {
+      "hidden": false,
+      "median": 85913.35,
+      "moe": 7601.74,
+      "n": 202,
+      "reason": "",
+      "se": 4621.12
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "d": 19916.98,
+      "label": "better",
+      "moe": 7689.7,
+      "se": 4674.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 79431.1,
+      "moe": 2859.52,
+      "n": 1194,
+      "reason": "",
+      "se": 1738.31
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "d": 34280.95,
+      "label": "better",
+      "moe": 7354.93,
+      "se": 4471.08
+     },
+     "major": {
+      "hidden": false,
+      "median": 65067.14,
+      "moe": 2327.83,
+      "n": 2714,
+      "reason": "",
+      "se": 1415.1
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "d": 13387.27,
+      "label": "about the same",
+      "moe": 17116.47,
+      "se": 10405.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 85541.19,
+      "moe": 15347.51,
+      "n": 165,
+      "reason": "",
+      "se": 9329.79
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "d": 37421.18,
+      "label": "better",
+      "moe": 7111.6,
+      "se": 4323.16
+     },
+     "major": {
+      "hidden": false,
+      "median": 61930.25,
+      "moe": 1802.7,
+      "n": 391,
+      "reason": "",
+      "se": 1095.86
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "d": 38433.09,
+      "label": "better",
+      "moe": 7148.97,
+      "se": 4345.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 2888.08,
+      "n": 522,
+      "reason": "",
+      "se": 1755.67
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "d": 31132.54,
+      "label": "better",
+      "moe": 8816.74,
+      "se": 5359.72
+     },
+     "major": {
+      "hidden": false,
+      "median": 68215.55,
+      "moe": 4707.84,
+      "n": 797,
+      "reason": "",
+      "se": 2861.91
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "d": 43736.69,
+      "label": "better",
+      "moe": 7639.42,
+      "se": 4644.03
+     },
+     "major": {
+      "hidden": false,
+      "median": 55859.65,
+      "moe": 2950.14,
+      "n": 144,
+      "reason": "",
+      "se": 1793.4
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "d": 36379.89,
+      "label": "better",
+      "moe": 9736.75,
+      "se": 5918.99
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 5660.48,
+      "n": 348,
+      "reason": "",
+      "se": 3441.02
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "d": 28193.77,
+      "label": "better",
+      "moe": 8704.06,
+      "se": 5291.22
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 5340.21,
+      "n": 382,
+      "reason": "",
+      "se": 3246.33
+     }
+    }
+   },
+   "econ_vs_all": {
+    "d": 21144.58,
+    "label": "better",
+    "moe": 6909.66,
+    "se": 4200.4
+   },
+   "economics": {
+    "hidden": false,
+    "median": 99430.18,
+    "moe": 6886.11,
+    "n": 1479,
+    "reason": "",
+    "se": 4186.09
+   },
+   "majors_present": 73
+  }
+ },
+ "grad=1|fulltime=0": {
+  "el_paso": {
+   "all": {
+    "hidden": false,
+    "median": 65067.14,
+    "moe": 2009.54,
+    "n": 2951,
+    "reason": "",
+    "se": 1221.6
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 7848.03,
+      "n": 108,
+      "reason": "",
+      "se": 4770.84
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 30931.78,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 18803.51
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 77560.66,
+      "moe": 34647.13,
+      "n": 4,
+      "reason": "n < 100",
+      "se": 21062.08
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 24939.36,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 15160.7
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 36990.47,
+      "moe": 24414.42,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 14841.59
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 335830.4,
+      "moe": 404115.42,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 245662.87
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 21430.87,
+      "n": 136,
+      "reason": "",
+      "se": 13027.88
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 86296.25,
+      "moe": 21973.67,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 13357.86
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 2780.38,
+      "n": 298,
+      "reason": "",
+      "se": 1690.2
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 115744.38,
+      "moe": 30283.85,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 18409.63
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 93072.8,
+      "moe": 43704.89,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 26568.32
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 83957.6,
+      "moe": 19131.68,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 11630.2
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62048.53,
+      "moe": 25393.6,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 15436.84
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68215.55,
+      "moe": 7645.44,
+      "n": 46,
+      "reason": "n < 100",
+      "se": 4647.69
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 80437.9,
+      "moe": 7374.41,
+      "n": 28,
+      "reason": "n < 100",
+      "se": 4482.92
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 90357.25,
+      "moe": 18705.44,
+      "n": 59,
+      "reason": "n < 100",
+      "se": 11371.09
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 3,
+      "reason": "age mix"
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 3820.8,
+      "n": 200,
+      "reason": "",
+      "se": 2322.67
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58656.82,
+      "moe": 4872.55,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 2962.03
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60869.26,
+      "moe": 8605.0,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 5231.0
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 89375.44,
+      "moe": 28721.7,
+      "n": 24,
+      "reason": "n < 100",
+      "se": 17460.0
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 84319.17,
+      "moe": 22102.51,
+      "n": 52,
+      "reason": "n < 100",
+      "se": 13436.18
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 6394.7,
+      "n": 54,
+      "reason": "n < 100",
+      "se": 3887.36
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 6819.75,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 4145.74
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 53736.98,
+      "moe": 12270.42,
+      "n": 51,
+      "reason": "n < 100",
+      "se": 7459.22
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 93072.8,
+      "moe": 24426.79,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 14849.11
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94961.41,
+      "moe": 60548.65,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 36807.69
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 36660.51,
+      "moe": 15870.52,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 9647.73
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 73098.0,
+      "moe": 12366.52,
+      "n": 59,
+      "reason": "n < 100",
+      "se": 7517.64
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 47368.98,
+      "moe": 24942.93,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 15162.87
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59878.83,
+      "moe": 11025.79,
+      "n": 23,
+      "reason": "n < 100",
+      "se": 6702.61
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62048.53,
+      "moe": 10413.77,
+      "n": 97,
+      "reason": "n < 100",
+      "se": 6330.56
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 60915.0,
+      "moe": 4547.18,
+      "n": 142,
+      "reason": "",
+      "se": 2764.24
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 3022.37,
+      "n": 23,
+      "reason": "n < 100",
+      "se": 1837.31
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 5,
+      "reason": "age mix"
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 57434.8,
+      "moe": 4336.79,
+      "n": 63,
+      "reason": "n < 100",
+      "se": 2636.35
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 13253.38,
+      "n": 38,
+      "reason": "n < 100",
+      "se": 8056.76
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 70383.16,
+      "moe": 12593.71,
+      "n": 38,
+      "reason": "n < 100",
+      "se": 7655.75
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71067.5,
+      "moe": 16750.98,
+      "n": 52,
+      "reason": "n < 100",
+      "se": 10182.97
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 4047.39,
+      "n": 75,
+      "reason": "n < 100",
+      "se": 2460.42
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 79759.72,
+      "moe": 14230.01,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 8650.46
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54295.58,
+      "moe": 12063.94,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 7333.7
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68148.77,
+      "moe": 5797.26,
+      "n": 77,
+      "reason": "n < 100",
+      "se": 3524.17
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61100.85,
+      "moe": 20020.6,
+      "n": 37,
+      "reason": "n < 100",
+      "se": 12170.57
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 61918.73,
+      "moe": 5152.18,
+      "n": 36,
+      "reason": "n < 100",
+      "se": 3132.02
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 41978.8,
+      "moe": 9992.28,
+      "n": 35,
+      "reason": "n < 100",
+      "se": 6074.34
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58770.32,
+      "moe": 25998.45,
+      "n": 28,
+      "reason": "n < 100",
+      "se": 15804.53
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 83789.48,
+      "moe": 12601.83,
+      "n": 60,
+      "reason": "n < 100",
+      "se": 7660.69
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64797.19,
+      "moe": 39103.48,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 23771.11
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 6,
+      "reason": "age mix"
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 5015.71,
+      "n": 40,
+      "reason": "n < 100",
+      "se": 3049.07
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59899.75,
+      "moe": 28453.56,
+      "n": 25,
+      "reason": "n < 100",
+      "se": 17297.0
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 47729.64,
+      "moe": 11460.97,
+      "n": 24,
+      "reason": "n < 100",
+      "se": 6967.15
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 75765.05,
+      "moe": 45621.59,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 27733.49
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 81140.39,
+      "moe": 6735.1,
+      "n": 188,
+      "reason": "",
+      "se": 4094.29
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 39879.86,
+      "moe": 60167.1,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 36575.74
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58656.82,
+      "moe": 5557.7,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 3378.54
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 112425.56,
+      "moe": 94658.48,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 57543.15
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 107537.5,
+      "moe": 67564.69,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 41072.76
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 50762.5,
+      "moe": 41529.54,
+      "n": 7,
+      "reason": "n < 100",
+      "se": 25245.92
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 81140.39,
+      "moe": 11117.12,
+      "n": 47,
+      "reason": "n < 100",
+      "se": 6758.13
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 2413.85,
+      "n": 166,
+      "reason": "",
+      "se": 1467.39
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67210.93,
+      "moe": 24975.54,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 15182.7
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71363.96,
+      "moe": 13288.14,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 8077.89
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62945.5,
+      "moe": 20081.03,
+      "n": 56,
+      "reason": "n < 100",
+      "se": 12207.32
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 54379.76,
+      "moe": 1825.42,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 1109.68
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 38620.5,
+      "moe": 40166.92,
+      "n": 12,
+      "reason": "n < 100",
+      "se": 24417.58
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 91651.27,
+      "moe": 19218.02,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 11682.69
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 19116.74,
+      "n": 26,
+      "reason": "n < 100",
+      "se": 11621.12
+     }
+    }
+   },
+   "econ_vs_all": {
+    "label": null
+   },
+   "economics": {
+    "hidden": true,
+    "median": 89375.44,
+    "moe": 28721.7,
+    "n": 24,
+    "reason": "n < 100",
+    "se": 17460.0
+   },
+   "majors_present": 71
+  },
+  "texas": {
+   "all": {
+    "hidden": false,
+    "median": 80437.9,
+    "moe": 654.62,
+    "n": 144837,
+    "reason": "",
+    "se": 397.95
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "d": 11544.17,
+      "label": "better",
+      "moe": 5876.38,
+      "se": 3572.27
+     },
+     "major": {
+      "hidden": false,
+      "median": 91303.89,
+      "moe": 2893.73,
+      "n": 5605,
+      "reason": "",
+      "se": 1759.11
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "d": 17306.87,
+      "label": "better",
+      "moe": 7055.3,
+      "se": 4288.94
+     },
+     "major": {
+      "hidden": false,
+      "median": 85541.19,
+      "moe": 4219.32,
+      "n": 907,
+      "reason": "",
+      "se": 2564.94
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "d": -18981.94,
+      "label": "worse",
+      "moe": 10351.23,
+      "se": 6292.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 121830.0,
+      "moe": 9246.25,
+      "n": 363,
+      "reason": "",
+      "se": 5620.82
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "d": 24137.81,
+      "label": "better",
+      "moe": 7360.25,
+      "se": 4474.32
+     },
+     "major": {
+      "hidden": false,
+      "median": 78710.25,
+      "moe": 5025.6,
+      "n": 1125,
+      "reason": "",
+      "se": 3055.07
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "d": 28454.26,
+      "label": "better",
+      "moe": 8372.88,
+      "se": 5089.9
+     },
+     "major": {
+      "hidden": false,
+      "median": 74543.04,
+      "moe": 6425.14,
+      "n": 840,
+      "reason": "",
+      "se": 3905.86
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "d": 35870.58,
+      "label": "better",
+      "moe": 7704.42,
+      "se": 4683.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 67031.58,
+      "moe": 4465.76,
+      "n": 525,
+      "reason": "",
+      "se": 2714.75
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "d": 21628.06,
+      "label": "better",
+      "moe": 6749.06,
+      "se": 4102.77
+     },
+     "major": {
+      "hidden": false,
+      "median": 81220.0,
+      "moe": 4197.07,
+      "n": 1047,
+      "reason": "",
+      "se": 2551.41
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "d": 41971.47,
+      "label": "better",
+      "moe": 9717.42,
+      "se": 5907.25
+     },
+     "major": {
+      "hidden": false,
+      "median": 60869.26,
+      "moe": 8246.83,
+      "n": 225,
+      "reason": "",
+      "se": 5013.27
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "d": -8395.76,
+      "label": "about the same",
+      "moe": 10831.27,
+      "se": 6584.36
+     },
+     "major": {
+      "hidden": false,
+      "median": 111243.82,
+      "moe": 10055.17,
+      "n": 738,
+      "reason": "",
+      "se": 6112.57
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "d": 16824.2,
+      "label": "better",
+      "moe": 6320.36,
+      "se": 3842.16
+     },
+     "major": {
+      "hidden": false,
+      "median": 86023.86,
+      "moe": 3350.17,
+      "n": 6453,
+      "reason": "",
+      "se": 2036.58
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "d": -4629.17,
+      "label": "about the same",
+      "moe": 12078.94,
+      "se": 7342.82
+     },
+     "major": {
+      "hidden": false,
+      "median": 107391.69,
+      "moe": 10531.4,
+      "n": 1126,
+      "reason": "",
+      "se": 6402.07
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "d": 23416.96,
+      "label": "better",
+      "moe": 5841.78,
+      "se": 3551.23
+     },
+     "major": {
+      "hidden": false,
+      "median": 79431.1,
+      "moe": 2367.86,
+      "n": 9996,
+      "reason": "",
+      "se": 1439.43
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "d": -38778.53,
+      "label": "worse",
+      "moe": 9165.34,
+      "se": 5571.64
+     },
+     "major": {
+      "hidden": false,
+      "median": 141678.45,
+      "moe": 8309.74,
+      "n": 1488,
+      "reason": "",
+      "se": 5051.52
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "d": 13506.06,
+      "label": "better",
+      "moe": 7978.44,
+      "se": 4850.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 89342.0,
+      "moe": 5636.12,
+      "n": 1170,
+      "reason": "",
+      "se": 3426.21
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "d": -7133.47,
+      "label": "worse",
+      "moe": 6066.85,
+      "se": 3688.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 109981.53,
+      "moe": 3762.24,
+      "n": 1690,
+      "reason": "",
+      "se": 2287.07
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "d": 32533.57,
+      "label": "better",
+      "moe": 8556.81,
+      "se": 5201.71
+     },
+     "major": {
+      "hidden": false,
+      "median": 70314.49,
+      "moe": 5771.85,
+      "n": 1298,
+      "reason": "",
+      "se": 3508.72
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "d": 29891.01,
+      "label": "better",
+      "moe": 5556.76,
+      "se": 3377.97
+     },
+     "major": {
+      "hidden": false,
+      "median": 72787.7,
+      "moe": 1869.45,
+      "n": 3410,
+      "reason": "",
+      "se": 1136.44
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "d": -16476.04,
+      "label": "worse",
+      "moe": 6298.74,
+      "se": 3829.02
+     },
+     "major": {
+      "hidden": false,
+      "median": 119324.1,
+      "moe": 3658.87,
+      "n": 1690,
+      "reason": "",
+      "se": 2224.24
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "d": -11703.08,
+      "label": "worse",
+      "moe": 6605.53,
+      "se": 4015.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 114551.14,
+      "moe": 3913.81,
+      "n": 4515,
+      "reason": "",
+      "se": 2379.21
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "d": 556.03,
+      "label": "about the same",
+      "moe": 8830.25,
+      "se": 5367.93
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 8195.55,
+      "n": 300,
+      "reason": "",
+      "se": 4982.1
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "d": 31780.56,
+      "label": "better",
+      "moe": 5728.86,
+      "se": 3482.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 2322.33,
+      "n": 3773,
+      "reason": "",
+      "se": 1411.75
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "d": 41747.21,
+      "label": "better",
+      "moe": 5475.57,
+      "se": 3328.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 1489.33,
+      "n": 426,
+      "reason": "",
+      "se": 905.37
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "d": 1323.06,
+      "label": "about the same",
+      "moe": 10169.37,
+      "se": 6181.99
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 9164.17,
+      "n": 774,
+      "reason": "",
+      "se": 5570.92
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 102848.06,
+      "moe": 5368.83,
+      "n": 2756,
+      "reason": "",
+      "se": 3263.72
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "d": -20043.17,
+      "label": "worse",
+      "moe": 6210.09,
+      "se": 3775.13
+     },
+     "major": {
+      "hidden": false,
+      "median": 122891.23,
+      "moe": 4011.91,
+      "n": 3658,
+      "reason": "",
+      "se": 2438.85
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "d": 41402.44,
+      "label": "better",
+      "moe": 5375.55,
+      "se": 3267.81
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 1408.05,
+      "n": 2620,
+      "reason": "",
+      "se": 855.96
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "d": 1323.06,
+      "label": "about the same",
+      "moe": 6866.45,
+      "se": 4174.13
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 4478.26,
+      "n": 1278,
+      "reason": "",
+      "se": 2722.35
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "d": 36731.45,
+      "label": "better",
+      "moe": 5382.34,
+      "se": 3271.94
+     },
+     "major": {
+      "hidden": false,
+      "median": 66116.61,
+      "moe": 1855.41,
+      "n": 3186,
+      "reason": "",
+      "se": 1127.91
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "d": 21894.99,
+      "label": "better",
+      "moe": 8513.95,
+      "se": 5175.66
+     },
+     "major": {
+      "hidden": false,
+      "median": 81140.39,
+      "moe": 6368.04,
+      "n": 771,
+      "reason": "",
+      "se": 3871.15
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "d": 31253.6,
+      "label": "better",
+      "moe": 9914.22,
+      "se": 6026.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 8328.01,
+      "n": 325,
+      "reason": "",
+      "se": 5062.62
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "d": 43186.01,
+      "label": "better",
+      "moe": 6147.66,
+      "se": 3737.18
+     },
+     "major": {
+      "hidden": false,
+      "median": 59662.05,
+      "moe": 2382.64,
+      "n": 1027,
+      "reason": "",
+      "se": 1448.41
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "d": -2098.94,
+      "label": "about the same",
+      "moe": 5811.47,
+      "se": 3532.81
+     },
+     "major": {
+      "hidden": false,
+      "median": 104947.0,
+      "moe": 3614.06,
+      "n": 4254,
+      "reason": "",
+      "se": 2197.0
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "d": 41747.21,
+      "label": "better",
+      "moe": 5648.29,
+      "se": 3433.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 2162.8,
+      "n": 1709,
+      "reason": "",
+      "se": 1314.77
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "d": 34769.55,
+      "label": "better",
+      "moe": 5842.18,
+      "se": 3551.48
+     },
+     "major": {
+      "hidden": false,
+      "median": 68021.75,
+      "moe": 3505.93,
+      "n": 1090,
+      "reason": "",
+      "se": 2131.26
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "d": 18890.46,
+      "label": "better",
+      "moe": 5642.98,
+      "se": 3430.38
+     },
+     "major": {
+      "hidden": false,
+      "median": 83957.6,
+      "moe": 1858.48,
+      "n": 6452,
+      "reason": "",
+      "se": 1129.78
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "d": 40714.4,
+      "label": "better",
+      "moe": 5403.03,
+      "se": 3284.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 62048.53,
+      "moe": 1361.39,
+      "n": 4811,
+      "reason": "",
+      "se": 827.59
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "d": -1064.53,
+      "label": "about the same",
+      "moe": 6665.4,
+      "se": 4051.91
+     },
+     "major": {
+      "hidden": false,
+      "median": 103898.95,
+      "moe": 3866.92,
+      "n": 1566,
+      "reason": "",
+      "se": 2350.71
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "d": 32193.65,
+      "label": "better",
+      "moe": 12844.28,
+      "se": 7808.07
+     },
+     "major": {
+      "hidden": false,
+      "median": 70401.22,
+      "moe": 12460.14,
+      "n": 214,
+      "reason": "",
+      "se": 7574.56
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "d": 21734.58,
+      "label": "better",
+      "moe": 9190.97,
+      "se": 5587.21
+     },
+     "major": {
+      "hidden": false,
+      "median": 81140.39,
+      "moe": 6166.78,
+      "n": 396,
+      "reason": "",
+      "se": 3748.81
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "d": 31253.6,
+      "label": "better",
+      "moe": 5470.05,
+      "se": 3325.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 1678.07,
+      "n": 2635,
+      "reason": "",
+      "se": 1020.11
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "d": 31253.6,
+      "label": "better",
+      "moe": 5621.7,
+      "se": 3417.45
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 2339.11,
+      "n": 2386,
+      "reason": "",
+      "se": 1421.95
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "d": 1323.06,
+      "label": "about the same",
+      "moe": 6871.87,
+      "se": 4177.43
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 5088.34,
+      "n": 916,
+      "reason": "",
+      "se": 3093.22
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "d": 7388.78,
+      "label": "better",
+      "moe": 5731.49,
+      "se": 3484.19
+     },
+     "major": {
+      "hidden": false,
+      "median": 95459.28,
+      "moe": 2152.04,
+      "n": 2662,
+      "reason": "",
+      "se": 1308.23
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "d": 37780.92,
+      "label": "better",
+      "moe": 5645.72,
+      "se": 3432.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 65067.14,
+      "moe": 1328.84,
+      "n": 1726,
+      "reason": "",
+      "se": 807.8
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "d": 22984.14,
+      "label": "better",
+      "moe": 7048.08,
+      "se": 4284.55
+     },
+     "major": {
+      "hidden": false,
+      "median": 79947.15,
+      "moe": 4441.13,
+      "n": 1212,
+      "reason": "",
+      "se": 2699.77
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "d": 29464.73,
+      "label": "better",
+      "moe": 6094.38,
+      "se": 3704.79
+     },
+     "major": {
+      "hidden": false,
+      "median": 73321.02,
+      "moe": 2516.19,
+      "n": 1117,
+      "reason": "",
+      "se": 1529.6
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "d": 31253.6,
+      "label": "better",
+      "moe": 5560.52,
+      "se": 3380.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 71594.46,
+      "moe": 808.86,
+      "n": 3930,
+      "reason": "",
+      "se": 491.71
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "d": 35816.48,
+      "label": "better",
+      "moe": 6449.49,
+      "se": 3920.66
+     },
+     "major": {
+      "hidden": false,
+      "median": 67031.58,
+      "moe": 2484.0,
+      "n": 1624,
+      "reason": "",
+      "se": 1510.03
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "d": 18890.46,
+      "label": "better",
+      "moe": 5462.46,
+      "se": 3320.64
+     },
+     "major": {
+      "hidden": false,
+      "median": 83957.6,
+      "moe": 1707.44,
+      "n": 3673,
+      "reason": "",
+      "se": 1037.96
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "d": 32515.63,
+      "label": "better",
+      "moe": 7184.14,
+      "se": 4367.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 70314.49,
+      "moe": 4317.81,
+      "n": 1105,
+      "reason": "",
+      "se": 2624.81
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "d": 14548.23,
+      "label": "better",
+      "moe": 7083.53,
+      "se": 4306.1
+     },
+     "major": {
+      "hidden": false,
+      "median": 88299.83,
+      "moe": 4997.8,
+      "n": 1819,
+      "reason": "",
+      "se": 3038.17
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "d": -18981.94,
+      "label": "worse",
+      "moe": 6060.32,
+      "se": 3684.08
+     },
+     "major": {
+      "hidden": false,
+      "median": 121830.0,
+      "moe": 2661.61,
+      "n": 3114,
+      "reason": "",
+      "se": 1618.0
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "d": 26704.31,
+      "label": "better",
+      "moe": 6835.27,
+      "se": 4155.18
+     },
+     "major": {
+      "hidden": false,
+      "median": 76143.75,
+      "moe": 4075.71,
+      "n": 703,
+      "reason": "",
+      "se": 2477.64
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "d": 17567.06,
+      "label": "better",
+      "moe": 12534.63,
+      "se": 7619.84
+     },
+     "major": {
+      "hidden": false,
+      "median": 85281.0,
+      "moe": 10247.05,
+      "n": 392,
+      "reason": "",
+      "se": 6229.21
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "d": 38887.31,
+      "label": "better",
+      "moe": 5444.07,
+      "se": 3309.47
+     },
+     "major": {
+      "hidden": false,
+      "median": 63960.75,
+      "moe": 1545.71,
+      "n": 1738,
+      "reason": "",
+      "se": 939.64
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "d": -8871.24,
+      "label": "worse",
+      "moe": 8437.39,
+      "se": 5129.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 111719.3,
+      "moe": 7575.81,
+      "n": 1662,
+      "reason": "",
+      "se": 4605.36
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "d": 24644.55,
+      "label": "better",
+      "moe": 6145.56,
+      "se": 3735.9
+     },
+     "major": {
+      "hidden": false,
+      "median": 78203.51,
+      "moe": 3215.81,
+      "n": 1353,
+      "reason": "",
+      "se": 1954.9
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "d": -1418.33,
+      "label": "about the same",
+      "moe": 9308.33,
+      "se": 5658.56
+     },
+     "major": {
+      "hidden": false,
+      "median": 103897.53,
+      "moe": 8173.23,
+      "n": 625,
+      "reason": "",
+      "se": 4968.53
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "d": 17306.87,
+      "label": "better",
+      "moe": 5166.24,
+      "se": 3140.57
+     },
+     "major": {
+      "hidden": false,
+      "median": 85541.19,
+      "moe": 1747.23,
+      "n": 6249,
+      "reason": "",
+      "se": 1062.14
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "d": 29385.16,
+      "label": "better",
+      "moe": 7454.45,
+      "se": 4531.58
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 5984.57,
+      "n": 444,
+      "reason": "",
+      "se": 3638.04
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "d": 37948.08,
+      "label": "better",
+      "moe": 5968.61,
+      "se": 3628.33
+     },
+     "major": {
+      "hidden": false,
+      "median": 64797.19,
+      "moe": 2906.01,
+      "n": 1590,
+      "reason": "",
+      "se": 1766.57
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "d": -6183.51,
+      "label": "about the same",
+      "moe": 9628.37,
+      "se": 5853.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 109144.88,
+      "moe": 9449.2,
+      "n": 458,
+      "reason": "",
+      "se": 5744.2
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "d": 25302.71,
+      "label": "better",
+      "moe": 9880.72,
+      "se": 6006.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 8610.6,
+      "n": 653,
+      "reason": "",
+      "se": 5234.4
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "d": -2098.94,
+      "label": "about the same",
+      "moe": 7665.01,
+      "se": 4659.58
+     },
+     "major": {
+      "hidden": false,
+      "median": 104947.0,
+      "moe": 6440.49,
+      "n": 669,
+      "reason": "",
+      "se": 3915.19
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "d": 13354.99,
+      "label": "better",
+      "moe": 6465.83,
+      "se": 3930.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 89493.07,
+      "moe": 3559.79,
+      "n": 2695,
+      "reason": "",
+      "se": 2164.01
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "d": 34632.51,
+      "label": "better",
+      "moe": 5644.6,
+      "se": 3431.37
+     },
+     "major": {
+      "hidden": false,
+      "median": 68215.55,
+      "moe": 1093.15,
+      "n": 6215,
+      "reason": "",
+      "se": 664.53
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "d": 19321.19,
+      "label": "better",
+      "moe": 10563.04,
+      "se": 6421.3
+     },
+     "major": {
+      "hidden": false,
+      "median": 83526.87,
+      "moe": 8597.64,
+      "n": 351,
+      "reason": "",
+      "se": 5226.53
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "d": 39636.37,
+      "label": "better",
+      "moe": 6042.27,
+      "se": 3673.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 63241.77,
+      "moe": 2637.87,
+      "n": 759,
+      "reason": "",
+      "se": 1603.57
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "d": 41747.21,
+      "label": "better",
+      "moe": 5455.01,
+      "se": 3316.11
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 1280.34,
+      "n": 1303,
+      "reason": "",
+      "se": 778.32
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "d": 32533.57,
+      "label": "better",
+      "moe": 6760.24,
+      "se": 4109.57
+     },
+     "major": {
+      "hidden": false,
+      "median": 70314.49,
+      "moe": 3730.8,
+      "n": 1463,
+      "reason": "",
+      "se": 2267.97
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "d": 42481.15,
+      "label": "better",
+      "moe": 6830.05,
+      "se": 4152.0
+     },
+     "major": {
+      "hidden": false,
+      "median": 60489.84,
+      "moe": 3662.28,
+      "n": 354,
+      "reason": "",
+      "se": 2226.31
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "d": 39879.86,
+      "label": "better",
+      "moe": 6166.99,
+      "se": 3748.93
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 2874.63,
+      "n": 734,
+      "reason": "",
+      "se": 1747.49
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "d": 29385.16,
+      "label": "better",
+      "moe": 7626.25,
+      "se": 4636.02
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 4290.26,
+      "n": 911,
+      "reason": "",
+      "se": 2608.06
+     }
+    }
+   },
+   "econ_vs_all": {
+    "d": 22410.16,
+    "label": "better",
+    "moe": 5226.79,
+    "se": 3177.38
+   },
+   "economics": {
+    "hidden": false,
+    "median": 102848.06,
+    "moe": 5368.83,
+    "n": 2756,
+    "reason": "",
+    "se": 3263.72
+   },
+   "majors_present": 73
+  }
+ },
+ "grad=1|fulltime=1": {
+  "el_paso": {
+   "all": {
+    "hidden": false,
+    "median": 67031.58,
+    "moe": 1086.65,
+    "n": 2610,
+    "reason": "",
+    "se": 660.58
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 65991.25,
+      "moe": 12763.72,
+      "n": 92,
+      "reason": "n < 100",
+      "se": 7759.1
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 31590.86,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 19204.17
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 77560.66,
+      "moe": 35049.34,
+      "n": 3,
+      "reason": "n < 100",
+      "se": 21306.59
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 70401.22,
+      "moe": 15736.14,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 9566.04
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 36990.47,
+      "moe": 30696.36,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 18660.4
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 602395.78,
+      "moe": 416437.94,
+      "n": 13,
+      "reason": "n < 100",
+      "se": 253153.77
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 82908.13,
+      "moe": 30921.6,
+      "n": 109,
+      "reason": "MOE / estimate > 0.30",
+      "se": 18797.33
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 86296.25,
+      "moe": 22235.22,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 13516.85
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 4339.46,
+      "n": 272,
+      "reason": "",
+      "se": 2637.97
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 115744.38,
+      "moe": 31263.08,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 19004.91
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 83789.48,
+      "moe": 48878.49,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 29713.37
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 83957.6,
+      "moe": 15145.97,
+      "n": 24,
+      "reason": "n < 100",
+      "se": 9207.28
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62945.5,
+      "moe": 17952.79,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 10913.55
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68215.55,
+      "moe": 6833.1,
+      "n": 42,
+      "reason": "n < 100",
+      "se": 4153.86
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 80809.19,
+      "moe": 8756.93,
+      "n": 27,
+      "reason": "n < 100",
+      "se": 5323.36
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 90357.25,
+      "moe": 21666.95,
+      "n": 53,
+      "reason": "n < 100",
+      "se": 13171.4
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 2,
+      "reason": "age mix"
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 63680.0,
+      "moe": 6982.15,
+      "n": 180,
+      "reason": "",
+      "se": 4244.47
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 65067.14,
+      "moe": 11752.69,
+      "n": 14,
+      "reason": "n < 100",
+      "se": 7144.49
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60869.26,
+      "moe": 7081.86,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 4305.08
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 89375.44,
+      "moe": 28060.13,
+      "n": 22,
+      "reason": "n < 100",
+      "se": 17057.83
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 84319.17,
+      "moe": 24548.85,
+      "n": 49,
+      "reason": "n < 100",
+      "se": 14923.31
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60915.0,
+      "moe": 8289.03,
+      "n": 50,
+      "reason": "n < 100",
+      "se": 5038.93
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67031.58,
+      "moe": 7297.74,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 4436.31
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 60869.26,
+      "moe": 8807.55,
+      "n": 45,
+      "reason": "n < 100",
+      "se": 5354.13
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 93072.8,
+      "moe": 30203.68,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 18360.9
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 125936.4,
+      "moe": 62190.37,
+      "n": 10,
+      "reason": "n < 100",
+      "se": 37805.69
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 37780.92,
+      "moe": 3411.21,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 2073.68
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 73734.74,
+      "moe": 11993.96,
+      "n": 51,
+      "reason": "n < 100",
+      "se": 7291.16
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 47368.98,
+      "moe": 25544.01,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 15528.27
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62562.81,
+      "moe": 6310.71,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 3836.3
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 69265.97,
+      "moe": 9147.79,
+      "n": 86,
+      "reason": "n < 100",
+      "se": 5560.96
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 61445.62,
+      "moe": 2390.0,
+      "n": 124,
+      "reason": "",
+      "se": 1452.89
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 2286.53,
+      "n": 21,
+      "reason": "n < 100",
+      "se": 1389.99
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 5,
+      "reason": "age mix"
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 0,
+      "reason": "no people"
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59662.05,
+      "moe": 6344.78,
+      "n": 52,
+      "reason": "n < 100",
+      "se": 3857.01
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 68215.55,
+      "moe": 10679.78,
+      "n": 34,
+      "reason": "n < 100",
+      "se": 6492.27
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 83526.87,
+      "moe": 18795.51,
+      "n": 35,
+      "reason": "n < 100",
+      "se": 11425.84
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71067.5,
+      "moe": 16696.56,
+      "n": 52,
+      "reason": "n < 100",
+      "se": 10149.88
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 5230.37,
+      "n": 69,
+      "reason": "n < 100",
+      "se": 3179.56
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 79759.72,
+      "moe": 16142.46,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 9813.05
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62945.5,
+      "moe": 17907.84,
+      "n": 23,
+      "reason": "n < 100",
+      "se": 10886.22
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 69265.97,
+      "moe": 9541.17,
+      "n": 65,
+      "reason": "n < 100",
+      "se": 5800.1
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71067.5,
+      "moe": 34956.51,
+      "n": 32,
+      "reason": "n < 100",
+      "se": 21250.16
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 63680.0,
+      "moe": 10588.59,
+      "n": 32,
+      "reason": "n < 100",
+      "se": 6436.83
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 41978.8,
+      "moe": 6692.67,
+      "n": 28,
+      "reason": "n < 100",
+      "se": 4068.5
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 74851.93,
+      "moe": 26375.65,
+      "n": 25,
+      "reason": "n < 100",
+      "se": 16033.83
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 85281.0,
+      "moe": 12255.62,
+      "n": 51,
+      "reason": "n < 100",
+      "se": 7450.22
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64797.19,
+      "moe": 39416.2,
+      "n": 19,
+      "reason": "n < 100",
+      "se": 23961.21
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 5,
+      "reason": "age mix"
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 62968.2,
+      "moe": 6433.6,
+      "n": 31,
+      "reason": "n < 100",
+      "se": 3911.0
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 59899.75,
+      "moe": 31330.33,
+      "n": 22,
+      "reason": "n < 100",
+      "se": 19045.79
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67006.5,
+      "moe": 9316.04,
+      "n": 20,
+      "reason": "n < 100",
+      "se": 5663.24
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 94452.3,
+      "moe": 64606.25,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 39274.31
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 81220.0,
+      "moe": 4952.07,
+      "n": 168,
+      "reason": "",
+      "se": 3010.38
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 39879.86,
+      "moe": 69831.82,
+      "n": 5,
+      "reason": "n < 100",
+      "se": 42450.95
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 58656.82,
+      "moe": 5483.18,
+      "n": 15,
+      "reason": "n < 100",
+      "se": 3333.24
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 112425.56,
+      "moe": 87331.65,
+      "n": 6,
+      "reason": "n < 100",
+      "se": 53089.15
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 139649.12,
+      "moe": 87404.01,
+      "n": 8,
+      "reason": "n < 100",
+      "se": 53133.14
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "n": 5,
+      "reason": "age mix"
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 81140.39,
+      "moe": 5198.35,
+      "n": 46,
+      "reason": "n < 100",
+      "se": 3160.09
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 2865.56,
+      "n": 146,
+      "reason": "",
+      "se": 1741.98
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 67210.93,
+      "moe": 24893.79,
+      "n": 9,
+      "reason": "n < 100",
+      "se": 15133.01
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 71363.96,
+      "moe": 13332.78,
+      "n": 18,
+      "reason": "n < 100",
+      "se": 8105.03
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 64976.0,
+      "moe": 11015.6,
+      "n": 51,
+      "reason": "n < 100",
+      "se": 6696.41
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 55621.91,
+      "moe": 1584.06,
+      "n": 16,
+      "reason": "n < 100",
+      "se": 962.96
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 42453.33,
+      "moe": 33534.21,
+      "n": 11,
+      "reason": "n < 100",
+      "se": 20385.54
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 91651.27,
+      "moe": 13361.44,
+      "n": 5,
+      "reason": "n < 100",
+      "se": 8122.46
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": true,
+      "median": 65628.26,
+      "moe": 14714.91,
+      "n": 22,
+      "reason": "n < 100",
+      "se": 8945.24
+     }
+    }
+   },
+   "econ_vs_all": {
+    "label": null
+   },
+   "economics": {
+    "hidden": true,
+    "median": 89375.44,
+    "moe": 28060.13,
+    "n": 22,
+    "reason": "n < 100",
+    "se": 17057.83
+   },
+   "majors_present": 71
+  },
+  "texas": {
+   "all": {
+    "hidden": false,
+    "median": 84319.17,
+    "moe": 1509.89,
+    "n": 129970,
+    "reason": "",
+    "se": 917.87
+   },
+   "by_major": {
+    "Accounting": {
+     "econ_vs_major": {
+      "d": 14523.51,
+      "label": "better",
+      "moe": 5646.77,
+      "se": 3432.69
+     },
+     "major": {
+      "hidden": false,
+      "median": 94961.41,
+      "moe": 1404.96,
+      "n": 5112,
+      "reason": "",
+      "se": 854.08
+     }
+    },
+    "Advertising and Public Relations": {
+     "econ_vs_major": {
+      "d": 20210.08,
+      "label": "better",
+      "moe": 6861.33,
+      "se": 4171.02
+     },
+     "major": {
+      "hidden": false,
+      "median": 89375.44,
+      "moe": 3738.55,
+      "n": 808,
+      "reason": "",
+      "se": 2272.67
+     }
+    },
+    "Aerospace Engineering": {
+     "econ_vs_major": {
+      "d": -12345.09,
+      "label": "worse",
+      "moe": 10729.12,
+      "se": 6522.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 121830.0,
+      "moe": 8648.01,
+      "n": 348,
+      "reason": "",
+      "se": 5257.15
+     }
+    },
+    "Agriculture": {
+     "econ_vs_major": {
+      "d": 25821.16,
+      "label": "better",
+      "moe": 7544.4,
+      "se": 4586.26
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 4726.26,
+      "n": 1030,
+      "reason": "",
+      "se": 2873.11
+     }
+    },
+    "Animal and Plant Sciences": {
+     "econ_vs_major": {
+      "d": 30109.27,
+      "label": "better",
+      "moe": 6892.29,
+      "se": 4189.84
+     },
+     "major": {
+      "hidden": false,
+      "median": 79431.1,
+      "moe": 4165.0,
+      "n": 756,
+      "reason": "",
+      "se": 2531.92
+     }
+    },
+    "Anthropology": {
+     "econ_vs_major": {
+      "d": 38417.41,
+      "label": "better",
+      "moe": 8095.17,
+      "se": 4921.07
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 5824.17,
+      "n": 456,
+      "reason": "",
+      "se": 3540.53
+     }
+    },
+    "Architecture": {
+     "econ_vs_major": {
+      "d": 24991.61,
+      "label": "better",
+      "moe": 6899.68,
+      "se": 4194.33
+     },
+     "major": {
+      "hidden": false,
+      "median": 84319.17,
+      "moe": 4236.9,
+      "n": 949,
+      "reason": "",
+      "se": 2575.63
+     }
+    },
+    "Art History": {
+     "econ_vs_major": {
+      "d": 40985.63,
+      "label": "better",
+      "moe": 9164.25,
+      "se": 5570.97
+     },
+     "major": {
+      "hidden": false,
+      "median": 68432.95,
+      "moe": 7365.51,
+      "n": 186,
+      "reason": "",
+      "se": 4477.51
+     }
+    },
+    "Biochemistry": {
+     "econ_vs_major": {
+      "d": -3971.14,
+      "label": "about the same",
+      "moe": 10530.29,
+      "se": 6401.39
+     },
+     "major": {
+      "hidden": false,
+      "median": 113647.58,
+      "moe": 10514.19,
+      "n": 655,
+      "reason": "",
+      "se": 6391.61
+     }
+    },
+    "Biology": {
+     "econ_vs_major": {
+      "d": 18112.41,
+      "label": "better",
+      "moe": 6747.41,
+      "se": 4101.77
+     },
+     "major": {
+      "hidden": false,
+      "median": 91372.5,
+      "moe": 3097.2,
+      "n": 5697,
+      "reason": "",
+      "se": 1882.8
+     }
+    },
+    "Business Analytics": {
+     "econ_vs_major": {
+      "d": -3151.12,
+      "label": "about the same",
+      "moe": 11696.83,
+      "se": 7110.54
+     },
+     "major": {
+      "hidden": false,
+      "median": 112692.75,
+      "moe": 9506.69,
+      "n": 1071,
+      "reason": "",
+      "se": 5779.15
+     }
+    },
+    "Business Management": {
+     "econ_vs_major": {
+      "d": 25527.31,
+      "label": "better",
+      "moe": 5712.06,
+      "se": 3472.38
+     },
+     "major": {
+      "hidden": false,
+      "median": 83957.6,
+      "moe": 766.44,
+      "n": 9128,
+      "reason": "",
+      "se": 465.92
+     }
+    },
+    "Chemical Engineering": {
+     "econ_vs_major": {
+      "d": -35750.18,
+      "label": "worse",
+      "moe": 8073.23,
+      "se": 4907.74
+     },
+     "major": {
+      "hidden": false,
+      "median": 145235.09,
+      "moe": 6782.8,
+      "n": 1394,
+      "reason": "",
+      "se": 4123.29
+     }
+    },
+    "Chemistry": {
+     "econ_vs_major": {
+      "d": 14599.69,
+      "label": "better",
+      "moe": 9812.57,
+      "se": 5965.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 94961.41,
+      "moe": 8730.42,
+      "n": 1057,
+      "reason": "",
+      "se": 5307.24
+     }
+    },
+    "Civil Engineering": {
+     "econ_vs_major": {
+      "d": -3164.52,
+      "label": "about the same",
+      "moe": 7303.9,
+      "se": 4440.06
+     },
+     "major": {
+      "hidden": false,
+      "median": 112425.56,
+      "moe": 4906.69,
+      "n": 1599,
+      "reason": "",
+      "se": 2982.79
+     }
+    },
+    "Commercial Art & Graphic Design": {
+     "econ_vs_major": {
+      "d": 33282.77,
+      "label": "better",
+      "moe": 6738.14,
+      "se": 4096.13
+     },
+     "major": {
+      "hidden": false,
+      "median": 76143.75,
+      "moe": 3162.73,
+      "n": 1142,
+      "reason": "",
+      "se": 1922.63
+     }
+    },
+    "Communications": {
+     "econ_vs_major": {
+      "d": 31281.4,
+      "label": "better",
+      "moe": 5432.85,
+      "se": 3302.64
+     },
+     "major": {
+      "hidden": false,
+      "median": 78203.51,
+      "moe": 1857.29,
+      "n": 3021,
+      "reason": "",
+      "se": 1129.05
+     }
+    },
+    "Computer Engineering": {
+     "econ_vs_major": {
+      "d": -13406.32,
+      "label": "worse",
+      "moe": 7711.77,
+      "se": 4688.01
+     },
+     "major": {
+      "hidden": false,
+      "median": 122891.23,
+      "moe": 5027.81,
+      "n": 1573,
+      "reason": "",
+      "se": 3056.42
+     }
+    },
+    "Computer Science": {
+     "econ_vs_major": {
+      "d": -9839.19,
+      "label": "worse",
+      "moe": 6875.91,
+      "se": 4179.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 119324.1,
+      "moe": 4290.74,
+      "n": 4215,
+      "reason": "",
+      "se": 2608.35
+     }
+    },
+    "Construction Services": {
+     "econ_vs_major": {
+      "d": 2136.78,
+      "label": "about the same",
+      "moe": 10031.32,
+      "se": 6098.07
+     },
+     "major": {
+      "hidden": false,
+      "median": 107391.69,
+      "moe": 9850.3,
+      "n": 283,
+      "reason": "",
+      "se": 5988.02
+     }
+    },
+    "Criminal Justice": {
+     "econ_vs_major": {
+      "d": 36022.01,
+      "label": "better",
+      "moe": 5627.35,
+      "se": 3420.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 1875.45,
+      "n": 3488,
+      "reason": "",
+      "se": 1140.09
+     }
+    },
+    "Early Childhood Education": {
+     "econ_vs_major": {
+      "d": 47436.38,
+      "label": "better",
+      "moe": 6043.61,
+      "se": 3673.93
+     },
+     "major": {
+      "hidden": false,
+      "median": 62048.53,
+      "moe": 2031.2,
+      "n": 362,
+      "reason": "",
+      "se": 1234.77
+     }
+    },
+    "Earth Sciences": {
+     "econ_vs_major": {
+      "d": -1486.5,
+      "label": "about the same",
+      "moe": 9451.19,
+      "se": 5745.41
+     },
+     "major": {
+      "hidden": false,
+      "median": 110971.41,
+      "moe": 8177.71,
+      "n": 713,
+      "reason": "",
+      "se": 4971.25
+     }
+    },
+    "Economics": {
+     "econ_vs_major": {
+      "label": null
+     },
+     "major": {
+      "hidden": false,
+      "median": 109484.91,
+      "moe": 5663.72,
+      "n": 2529,
+      "reason": "",
+      "se": 3442.99
+     }
+    },
+    "Electrical Engineering": {
+     "econ_vs_major": {
+      "d": -17421.34,
+      "label": "worse",
+      "moe": 6940.06,
+      "se": 4218.88
+     },
+     "major": {
+      "hidden": false,
+      "median": 126906.25,
+      "moe": 4186.51,
+      "n": 3441,
+      "reason": "",
+      "se": 2544.99
+     }
+    },
+    "Elementary Education": {
+     "econ_vs_major": {
+      "d": 46243.14,
+      "label": "better",
+      "moe": 5633.18,
+      "se": 3424.42
+     },
+     "major": {
+      "hidden": false,
+      "median": 63241.77,
+      "moe": 1016.17,
+      "n": 2268,
+      "reason": "",
+      "se": 617.73
+     }
+    },
+    "Engineering Technologies": {
+     "econ_vs_major": {
+      "d": 4537.91,
+      "label": "about the same",
+      "moe": 8016.94,
+      "se": 4873.52
+     },
+     "major": {
+      "hidden": false,
+      "median": 104947.0,
+      "moe": 5002.32,
+      "n": 1198,
+      "reason": "",
+      "se": 3040.93
+     }
+    },
+    "English Language": {
+     "econ_vs_major": {
+      "d": 38417.41,
+      "label": "better",
+      "moe": 5855.65,
+      "se": 3559.67
+     },
+     "major": {
+      "hidden": false,
+      "median": 71067.5,
+      "moe": 2045.31,
+      "n": 2771,
+      "reason": "",
+      "se": 1243.35
+     }
+    },
+    "Environmental Studies": {
+     "econ_vs_major": {
+      "d": 25695.44,
+      "label": "better",
+      "moe": 7637.51,
+      "se": 4642.87
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 4880.45,
+      "n": 707,
+      "reason": "",
+      "se": 2966.84
+     }
+    },
+    "Ethnic Studies": {
+     "econ_vs_major": {
+      "d": 31924.25,
+      "label": "better",
+      "moe": 9238.16,
+      "se": 5615.9
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 7499.94,
+      "n": 289,
+      "reason": "",
+      "se": 4559.24
+     }
+    },
+    "Family and Consumer Sciences": {
+     "econ_vs_major": {
+      "d": 46516.71,
+      "label": "better",
+      "moe": 6195.32,
+      "se": 3766.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 62968.2,
+      "moe": 2317.34,
+      "n": 859,
+      "reason": "",
+      "se": 1408.72
+     }
+    },
+    "Finance": {
+     "econ_vs_major": {
+      "d": -2192.59,
+      "label": "about the same",
+      "moe": 6468.38,
+      "se": 3932.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 111677.5,
+      "moe": 4134.59,
+      "n": 3962,
+      "reason": "",
+      "se": 2513.43
+     }
+    },
+    "Fine Arts": {
+     "econ_vs_major": {
+      "d": 43570.53,
+      "label": "better",
+      "moe": 5876.9,
+      "se": 3572.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 65914.39,
+      "moe": 1536.22,
+      "n": 1430,
+      "reason": "",
+      "se": 933.87
+     }
+    },
+    "Foreign Language": {
+     "econ_vs_major": {
+      "d": 36386.91,
+      "label": "better",
+      "moe": 5877.5,
+      "se": 3572.95
+     },
+     "major": {
+      "hidden": false,
+      "median": 73098.0,
+      "moe": 3113.35,
+      "n": 937,
+      "reason": "",
+      "se": 1892.62
+     }
+    },
+    "General Business": {
+     "econ_vs_major": {
+      "d": 20109.47,
+      "label": "better",
+      "moe": 5923.61,
+      "se": 3600.98
+     },
+     "major": {
+      "hidden": false,
+      "median": 89375.44,
+      "moe": 1151.6,
+      "n": 5893,
+      "reason": "",
+      "se": 700.06
+     }
+    },
+    "General Education": {
+     "econ_vs_major": {
+      "d": 45524.16,
+      "label": "better",
+      "moe": 5852.93,
+      "se": 3558.01
+     },
+     "major": {
+      "hidden": false,
+      "median": 63960.75,
+      "moe": 1604.62,
+      "n": 4284,
+      "reason": "",
+      "se": 975.45
+     }
+    },
+    "General Engineering": {
+     "econ_vs_major": {
+      "d": 1882.28,
+      "label": "about the same",
+      "moe": 8058.93,
+      "se": 4899.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 107616.5,
+      "moe": 5118.15,
+      "n": 1463,
+      "reason": "",
+      "se": 3111.34
+     }
+    },
+    "General Social Sciences": {
+     "econ_vs_major": {
+      "d": 31917.9,
+      "label": "better",
+      "moe": 17300.84,
+      "se": 10517.23
+     },
+     "major": {
+      "hidden": false,
+      "median": 77560.66,
+      "moe": 16130.36,
+      "n": 188,
+      "reason": "",
+      "se": 9805.69
+     }
+    },
+    "Geography": {
+     "econ_vs_major": {
+      "d": 25642.65,
+      "label": "better",
+      "moe": 8384.01,
+      "se": 5096.66
+     },
+     "major": {
+      "hidden": false,
+      "median": 83789.48,
+      "moe": 5209.73,
+      "n": 355,
+      "reason": "",
+      "se": 3167.01
+     }
+    },
+    "Health Services": {
+     "econ_vs_major": {
+      "d": 32874.52,
+      "label": "better",
+      "moe": 6068.26,
+      "se": 3688.91
+     },
+     "major": {
+      "hidden": false,
+      "median": 76611.31,
+      "moe": 3747.61,
+      "n": 2260,
+      "reason": "",
+      "se": 2278.18
+     }
+    },
+    "History": {
+     "econ_vs_major": {
+      "d": 36022.01,
+      "label": "better",
+      "moe": 5763.87,
+      "se": 3503.87
+     },
+     "major": {
+      "hidden": false,
+      "median": 73462.9,
+      "moe": 1306.11,
+      "n": 2162,
+      "reason": "",
+      "se": 793.98
+     }
+    },
+    "Industrial Engineering": {
+     "econ_vs_major": {
+      "d": 2883.66,
+      "label": "about the same",
+      "moe": 9890.48,
+      "se": 6012.45
+     },
+     "major": {
+      "hidden": false,
+      "median": 106601.25,
+      "moe": 8446.1,
+      "n": 842,
+      "reason": "",
+      "se": 5134.41
+     }
+    },
+    "Information Systems & Management": {
+     "econ_vs_major": {
+      "d": 10249.22,
+      "label": "better",
+      "moe": 7071.22,
+      "se": 4298.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 99039.0,
+      "moe": 3832.99,
+      "n": 2488,
+      "reason": "",
+      "se": 2330.08
+     }
+    },
+    "Interdisciplinary Studies": {
+     "econ_vs_major": {
+      "d": 43493.66,
+      "label": "better",
+      "moe": 5769.54,
+      "se": 3507.32
+     },
+     "major": {
+      "hidden": false,
+      "median": 65991.25,
+      "moe": 1139.2,
+      "n": 1543,
+      "reason": "",
+      "se": 692.52
+     }
+    },
+    "International Affairs": {
+     "econ_vs_major": {
+      "d": 23864.84,
+      "label": "better",
+      "moe": 7495.58,
+      "se": 4556.59
+     },
+     "major": {
+      "hidden": false,
+      "median": 85541.19,
+      "moe": 4567.41,
+      "n": 1084,
+      "reason": "",
+      "se": 2776.54
+     }
+    },
+    "Journalism": {
+     "econ_vs_major": {
+      "d": 31281.4,
+      "label": "better",
+      "moe": 6751.98,
+      "se": 4104.55
+     },
+     "major": {
+      "hidden": false,
+      "median": 78203.51,
+      "moe": 4291.63,
+      "n": 999,
+      "reason": "",
+      "se": 2608.9
+     }
+    },
+    "Leisure and Hospitality": {
+     "econ_vs_major": {
+      "d": 35503.97,
+      "label": "better",
+      "moe": 6231.4,
+      "se": 3788.09
+     },
+     "major": {
+      "hidden": false,
+      "median": 73980.94,
+      "moe": 2566.14,
+      "n": 3442,
+      "reason": "",
+      "se": 1559.96
+     }
+    },
+    "Liberal Arts": {
+     "econ_vs_major": {
+      "d": 40363.97,
+      "label": "better",
+      "moe": 6414.35,
+      "se": 3899.3
+     },
+     "major": {
+      "hidden": false,
+      "median": 69207.98,
+      "moe": 2552.97,
+      "n": 1439,
+      "reason": "",
+      "se": 1551.96
+     }
+    },
+    "Marketing": {
+     "econ_vs_major": {
+      "d": 19127.66,
+      "label": "better",
+      "moe": 5952.37,
+      "se": 3618.46
+     },
+     "major": {
+      "hidden": false,
+      "median": 90357.25,
+      "moe": 2719.86,
+      "n": 3251,
+      "reason": "",
+      "se": 1653.41
+     }
+    },
+    "Mass Media": {
+     "econ_vs_major": {
+      "d": 36163.89,
+      "label": "better",
+      "moe": 7360.72,
+      "se": 4474.6
+     },
+     "major": {
+      "hidden": false,
+      "median": 73321.02,
+      "moe": 4604.17,
+      "n": 971,
+      "reason": "",
+      "se": 2798.88
+     }
+    },
+    "Mathematics": {
+     "econ_vs_major": {
+      "d": 17645.24,
+      "label": "better",
+      "moe": 7762.69,
+      "se": 4718.96
+     },
+     "major": {
+      "hidden": false,
+      "median": 91879.56,
+      "moe": 5654.25,
+      "n": 1650,
+      "reason": "",
+      "se": 3437.23
+     }
+    },
+    "Mechanical Engineering": {
+     "econ_vs_major": {
+      "d": -16406.09,
+      "label": "worse",
+      "moe": 6787.6,
+      "se": 4126.2
+     },
+     "major": {
+      "hidden": false,
+      "median": 125891.0,
+      "moe": 4886.21,
+      "n": 2945,
+      "reason": "",
+      "se": 2970.34
+     }
+    },
+    "Medical Technicians": {
+     "econ_vs_major": {
+      "d": 28352.23,
+      "label": "better",
+      "moe": 8206.88,
+      "se": 4988.99
+     },
+     "major": {
+      "hidden": false,
+      "median": 81220.0,
+      "moe": 6289.99,
+      "n": 589,
+      "reason": "",
+      "se": 3823.7
+     }
+    },
+    "Miscellaneous Biological Science": {
+     "econ_vs_major": {
+      "d": 16734.29,
+      "label": "better",
+      "moe": 16531.99,
+      "se": 10049.84
+     },
+     "major": {
+      "hidden": false,
+      "median": 93403.0,
+      "moe": 15027.3,
+      "n": 340,
+      "reason": "",
+      "se": 9135.14
+     }
+    },
+    "Miscellaneous Education": {
+     "econ_vs_major": {
+      "d": 44417.77,
+      "label": "better",
+      "moe": 5988.48,
+      "se": 3640.41
+     },
+     "major": {
+      "hidden": false,
+      "median": 65067.14,
+      "moe": 1867.69,
+      "n": 1511,
+      "reason": "",
+      "se": 1135.37
+     }
+    },
+    "Miscellaneous Engineering": {
+     "econ_vs_major": {
+      "d": -9839.19,
+      "label": "worse",
+      "moe": 7110.77,
+      "se": 4322.65
+     },
+     "major": {
+      "hidden": false,
+      "median": 119324.1,
+      "moe": 4794.93,
+      "n": 1533,
+      "reason": "",
+      "se": 2914.85
+     }
+    },
+    "Miscellaneous Physical Sciences": {
+     "econ_vs_major": {
+      "d": 25958.04,
+      "label": "better",
+      "moe": 6915.65,
+      "se": 4204.05
+     },
+     "major": {
+      "hidden": false,
+      "median": 83526.87,
+      "moe": 5397.34,
+      "n": 1203,
+      "reason": "",
+      "se": 3281.06
+     }
+    },
+    "Miscellaneous Technologies": {
+     "econ_vs_major": {
+      "d": 7959.91,
+      "label": "about the same",
+      "moe": 9724.34,
+      "se": 5911.45
+     },
+     "major": {
+      "hidden": false,
+      "median": 101525.0,
+      "moe": 8208.14,
+      "n": 532,
+      "reason": "",
+      "se": 4989.75
+     }
+    },
+    "Nursing": {
+     "econ_vs_major": {
+      "d": 19991.84,
+      "label": "better",
+      "moe": 5938.59,
+      "se": 3610.08
+     },
+     "major": {
+      "hidden": false,
+      "median": 89493.07,
+      "moe": 2017.24,
+      "n": 5346,
+      "reason": "",
+      "se": 1226.29
+     }
+    },
+    "Nutrition Sciences": {
+     "econ_vs_major": {
+      "d": 31824.13,
+      "label": "better",
+      "moe": 6117.22,
+      "se": 3718.67
+     },
+     "major": {
+      "hidden": false,
+      "median": 77660.78,
+      "moe": 3523.62,
+      "n": 376,
+      "reason": "",
+      "se": 2142.02
+     }
+    },
+    "Performing Arts": {
+     "econ_vs_major": {
+      "d": 41269.36,
+      "label": "better",
+      "moe": 6645.31,
+      "se": 4039.7
+     },
+     "major": {
+      "hidden": false,
+      "median": 68215.55,
+      "moe": 3053.0,
+      "n": 1300,
+      "reason": "",
+      "se": 1855.93
+     }
+    },
+    "Pharmacy": {
+     "econ_vs_major": {
+      "d": -6864.99,
+      "label": "about the same",
+      "moe": 12447.33,
+      "se": 7566.77
+     },
+     "major": {
+      "hidden": false,
+      "median": 116091.61,
+      "moe": 11557.74,
+      "n": 377,
+      "reason": "",
+      "se": 7025.98
+     }
+    },
+    "Philosophy": {
+     "econ_vs_major": {
+      "d": 23556.46,
+      "label": "better",
+      "moe": 9722.2,
+      "se": 5910.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 85913.35,
+      "moe": 8212.35,
+      "n": 580,
+      "reason": "",
+      "se": 4992.31
+     }
+    },
+    "Physics": {
+     "econ_vs_major": {
+      "d": 1816.62,
+      "label": "about the same",
+      "moe": 9984.67,
+      "se": 6069.71
+     },
+     "major": {
+      "hidden": false,
+      "median": 107391.69,
+      "moe": 8246.57,
+      "n": 620,
+      "reason": "",
+      "se": 5013.11
+     }
+    },
+    "Political Science": {
+     "econ_vs_major": {
+      "d": 14523.51,
+      "label": "better",
+      "moe": 6760.71,
+      "se": 4109.85
+     },
+     "major": {
+      "hidden": false,
+      "median": 94961.41,
+      "moe": 3506.66,
+      "n": 2470,
+      "reason": "",
+      "se": 2131.71
+     }
+    },
+    "Psychology": {
+     "econ_vs_major": {
+      "d": 37385.91,
+      "label": "better",
+      "moe": 5852.47,
+      "se": 3557.73
+     },
+     "major": {
+      "hidden": false,
+      "median": 72099.0,
+      "moe": 1343.85,
+      "n": 5352,
+      "reason": "",
+      "se": 816.93
+     }
+    },
+    "Public Policy and Law": {
+     "econ_vs_major": {
+      "d": 23188.66,
+      "label": "better",
+      "moe": 12310.53,
+      "se": 7483.61
+     },
+     "major": {
+      "hidden": false,
+      "median": 86296.25,
+      "moe": 10625.87,
+      "n": 314,
+      "reason": "",
+      "se": 6459.5
+     }
+    },
+    "Secondary Education": {
+     "econ_vs_major": {
+      "d": 43570.53,
+      "label": "better",
+      "moe": 6189.52,
+      "se": 3762.62
+     },
+     "major": {
+      "hidden": false,
+      "median": 65914.39,
+      "moe": 1776.58,
+      "n": 680,
+      "reason": "",
+      "se": 1079.99
+     }
+    },
+    "Social Services": {
+     "econ_vs_major": {
+      "d": 44687.72,
+      "label": "better",
+      "moe": 6713.94,
+      "se": 4081.42
+     },
+     "major": {
+      "hidden": false,
+      "median": 64797.19,
+      "moe": 3360.56,
+      "n": 1136,
+      "reason": "",
+      "se": 2042.89
+     }
+    },
+    "Sociology": {
+     "econ_vs_major": {
+      "d": 36163.89,
+      "label": "better",
+      "moe": 6308.82,
+      "se": 3835.15
+     },
+     "major": {
+      "hidden": false,
+      "median": 73321.02,
+      "moe": 2881.02,
+      "n": 1298,
+      "reason": "",
+      "se": 1751.38
+     }
+    },
+    "Special Education": {
+     "econ_vs_major": {
+      "d": 48152.98,
+      "label": "better",
+      "moe": 7865.92,
+      "se": 4781.72
+     },
+     "major": {
+      "hidden": false,
+      "median": 61100.85,
+      "moe": 4822.07,
+      "n": 302,
+      "reason": "",
+      "se": 2931.35
+     }
+    },
+    "Theology and Religion": {
+     "econ_vs_major": {
+      "d": 42273.98,
+      "label": "better",
+      "moe": 7063.7,
+      "se": 4294.04
+     },
+     "major": {
+      "hidden": false,
+      "median": 67210.93,
+      "moe": 3761.51,
+      "n": 647,
+      "reason": "",
+      "se": 2286.63
+     }
+    },
+    "Treatment Therapy": {
+     "econ_vs_major": {
+      "d": 31278.11,
+      "label": "better",
+      "moe": 8200.52,
+      "se": 4985.12
+     },
+     "major": {
+      "hidden": false,
+      "median": 78209.09,
+      "moe": 4649.4,
+      "n": 771,
+      "reason": "",
+      "se": 2826.39
+     }
+    }
+   },
+   "econ_vs_all": {
+    "d": 25165.74,
+    "label": "better",
+    "moe": 5736.69,
+    "se": 3487.35
+   },
+   "economics": {
+    "hidden": false,
+    "median": 109484.91,
+    "moe": 5663.72,
+    "n": 2529,
+    "reason": "",
+    "se": 3442.99
+   },
+   "majors_present": 73
+  }
+ }
+}

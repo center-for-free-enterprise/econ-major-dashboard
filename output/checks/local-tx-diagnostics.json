@@ -1,0 +1,128 @@
+{
+ "dona_ana_pumas": [
+  "01001",
+  "01002"
+ ],
+ "dona_ana_straddling_pumas": [],
+ "el_paso_pumas": [
+  "03305",
+  "03306",
+  "03307",
+  "03308",
+  "03309",
+  "03310"
+ ],
+ "el_paso_straddling_pumas": [],
+ "paso_del_norte_summary": {
+  "grad=0|fulltime=0|paso_del_norte": {
+   "all_n": 2276,
+   "econ_hidden": true,
+   "econ_median": 44687.72,
+   "econ_n": 15,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 5
+  },
+  "grad=0|fulltime=1|paso_del_norte": {
+   "all_n": 1981,
+   "econ_hidden": true,
+   "econ_median": 44687.72,
+   "econ_n": 13,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 3
+  },
+  "grad=1|fulltime=0|paso_del_norte": {
+   "all_n": 3522,
+   "econ_hidden": true,
+   "econ_median": 87985.22,
+   "econ_n": 29,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 8
+  },
+  "grad=1|fulltime=1|paso_del_norte": {
+   "all_n": 3113,
+   "econ_hidden": true,
+   "econ_median": 87985.22,
+   "econ_n": 26,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 7
+  }
+ },
+ "summary": {
+  "grad=0|fulltime=0|el_paso": {
+   "all_n": 1955,
+   "econ_hidden": true,
+   "econ_median": 44687.72,
+   "econ_n": 14,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 3
+  },
+  "grad=0|fulltime=0|texas": {
+   "all_n": 90118,
+   "econ_hidden": false,
+   "econ_median": 91372.5,
+   "econ_n": 1629,
+   "econ_reason": "",
+   "econ_vs_all": "better",
+   "majors_shown": 72
+  },
+  "grad=0|fulltime=1|el_paso": {
+   "all_n": 1706,
+   "econ_hidden": true,
+   "econ_median": 44687.72,
+   "econ_n": 13,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 3
+  },
+  "grad=0|fulltime=1|texas": {
+   "all_n": 80575,
+   "econ_hidden": false,
+   "econ_median": 99430.18,
+   "econ_n": 1479,
+   "econ_reason": "",
+   "econ_vs_all": "better",
+   "majors_shown": 72
+  },
+  "grad=1|fulltime=0|el_paso": {
+   "all_n": 2951,
+   "econ_hidden": true,
+   "econ_median": 89375.44,
+   "econ_n": 24,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 7
+  },
+  "grad=1|fulltime=0|texas": {
+   "all_n": 144837,
+   "econ_hidden": false,
+   "econ_median": 102848.06,
+   "econ_n": 2756,
+   "econ_reason": "",
+   "econ_vs_all": "better",
+   "majors_shown": 72
+  },
+  "grad=1|fulltime=1|el_paso": {
+   "all_n": 2610,
+   "econ_hidden": true,
+   "econ_median": 89375.44,
+   "econ_n": 22,
+   "econ_reason": "n < 100",
+   "econ_vs_all": null,
+   "majors_shown": 5
+  },
+  "grad=1|fulltime=1|texas": {
+   "all_n": 129970,
+   "econ_hidden": false,
+   "econ_median": 109484.91,
+   "econ_n": 2529,
+   "econ_reason": "",
+   "econ_vs_all": "better",
+   "majors_shown": 72
+  }
+ }
+}

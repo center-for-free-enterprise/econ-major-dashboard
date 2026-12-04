@@ -1,0 +1,115 @@
+{
+ "bundle": "2024-1yr_2020-24-5yr_6f8bddb5-txd061d0",
+ "code": {
+  "scripts/build_acs5_panels.py": "b7f329370f882e731dbb4f17512ee8c1946828746d11a43f9e8328fccbab0e93",
+  "scripts/build_rank_panel.py": "21de91c3189091e8afaaec3a4f2e2f5aa04b5134e72f134e8d8f0a1b03a9b7be",
+  "scripts/extract_acs5.py": "c3ea0bd5f1b306adcad26477f549f012b99547ae884fb0d36c54bf57986560cb",
+  "scripts/occp_labels.py": "8ed20882b9fa2675323aacd1de2e524abd9eda48b008e1f16da3a0c4374727db",
+  "scripts/vintage.py": "3f48dbf7399c3a2c82829c9e1eec4a5daccbef061ccfeca8a7df7007d97c4416"
+ },
+ "dictionaries": {
+  "acs1": "cd562a3719c6cdf79736bd9cfbacf8c20e650d641c62abd7e67fd131da036e18",
+  "acs5": "8816ab616c9025bf6a217588d18c402ebb84ddf889d5d1bd7161a9f0c2e099ae"
+ },
+ "dollars": "2024 dollars (ADJINC)",
+ "files": {
+  "codes.json": "7312b656e0446bd6a13bdd575e311537a882ea110ef3ff9924ed084fbd450659",
+  "compare.json": "e8e8801fb74db888e8d283c1849eb7c155ba80609cd7e4f0c8ed17b93aa7a989",
+  "lifetime.json": "cbd65304c2f7cb7a39df9b2e721191c9eb22bca362085cbd7eb7aea5865c7fab",
+  "local.json": "eb45cac4397dfff3cfa9cd6cf7621a7e721c73ddd8960c27002135f9dbb2e45c",
+  "rank.json": "08f54728cdb12fb1c953e7f771b7b968f5893c2e69a1991d2c84f01fb4f99f4f",
+  "same_occupation.json": "fc451f24a2639378ed42bbf9ae1bda990018a5fdff9f325fe454b12e583db41a"
+ },
+ "gates": {
+  "el_paso_pumas": 6,
+  "fod1p_unmapped_persons": 0,
+  "negative_weight_cells": 329,
+  "occp_without_label": [],
+  "same_occupation_majors_present": {
+   "grad=0": 73,
+   "grad=1": 73
+  },
+  "south_florida_pumas": 52
+ },
+ "git_commit": "5d40f8693374bf34b93d2a2a1232ab3deba30271",
+ "local_build": {
+  "areas": {
+   "el_paso": "Living in El Paso",
+   "texas": "Living in Texas"
+  },
+  "built_from": "2024-1yr_2020-24-5yr_6f8bddb5-9f248b",
+  "el_paso_pumas": [
+   "03305",
+   "03306",
+   "03307",
+   "03308",
+   "03309",
+   "03310"
+  ],
+  "rule": "PUMAs fully inside El Paso County (48141); spec/acs5-panels.yaml local rules otherwise",
+  "script": "scripts/build_local_tx.py",
+  "script_sha256": "ddf8dcfe9441074feca4282eeb3295e9fa5b3c62c3213a8d889253d2899c70e2",
+  "sources": {
+   "raw/acs5-2020-2024/csv_pnm.zip": "92a34f8c31b8edf6da8863ca73259700c34352b3e0a420c0036c672482bb70a7",
+   "raw/acs5-2020-2024/csv_ptx.zip": "4ea2f374dd8870daccba5d1080627ea5c84fd64e3a07633a3b9e75f27593590c"
+  },
+  "tract_puma": "5262f460b2c8dbe86b00549e916317b1791fdc595c9af72ab18f6f6a67040531"
+ },
+ "source_records": {
+  "acs1-2024": {
+   "bytes": 602847146,
+   "dictionary": {
+    "bytes": 329514,
+    "sha256": "cd562a3719c6cdf79736bd9cfbacf8c20e650d641c62abd7e67fd131da036e18",
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.csv"
+   },
+   "last_modified": "Thu, 04 Dec 2025 12:00:14 GMT",
+   "sha256": "afdc6d90c6e2f0bab365ed32d95ba4c4d8ac651162f46ac7861295b2dc469894",
+   "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pus.zip"
+  },
+  "acs5-2020-2024": {
+   "bytes": 2273780719,
+   "dictionary": {
+    "bytes": 330431,
+    "sha256": "8816ab616c9025bf6a217588d18c402ebb84ddf889d5d1bd7161a9f0c2e099ae",
+    "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2020-2024.csv"
+   },
+   "last_modified": "Thu, 05 Mar 2026 12:10:41 GMT",
+   "sha256": "7e8f4f189d850fef9dd79de0ae0c6a6398471df27631e5a6613479b739e06d27",
+   "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_pus.zip"
+  }
+ },
+ "sources": {
+  "raw/acs1-2024/csv_pus.zip": "afdc6d90c6e2f0bab365ed32d95ba4c4d8ac651162f46ac7861295b2dc469894",
+  "raw/acs5-2020-2024/csv_pus.zip": "7e8f4f189d850fef9dd79de0ae0c6a6398471df27631e5a6613479b739e06d27"
+ },
+ "spec": {
+  "spec/acs5-panels.yaml": "2d031e6760acc3f7409ae000cfdad3b12e57ae926c455577eb87890a70822af4",
+  "spec/front-end.yaml": "f7a021b05e27cc530fa99f432c5314b00a7864bf3c7f87a9cfc5f45fa1d63a0c",
+  "spec/lifetime-panel.yaml": "06a4e2a24c465d498f07f9cd290ddda9440b864cc160b70ae3232c13d80ecc62",
+  "spec/major73.csv": "0682075400397f0c84e2a55f87888bd5b81a6d86c2276df81b0ca12aed5b3d47",
+  "spec/rank-panel.yaml": "65cc71e9c84e40a24a40047a035ac811c48300b881e7385984048d1615c2af1e",
+  "spec/vintage.json": "c7669bdf86c9d112d448b412281a03c6c7fa95944ba1b73207327ed6d096619e"
+ },
+ "stats": {
+  "acs1": {
+   "civilian_employed_recent_grads": 51729,
+   "civilian_employed_recent_grads_unscored": 0,
+   "fod1p_missing_persons": 0,
+   "fod1p_unmapped_persons": 0,
+   "pwgtp_sum": 43818205,
+   "records_kept": 401748
+  },
+  "acs5": {
+   "fod1p_unmapped_persons": 0,
+   "lifetime_negative_pernp": 753,
+   "pwgtp_sum": 69469358,
+   "records_kept": 3306902
+  }
+ },
+ "worktree_dirty": false,
+ "years": {
+  "other": "ACS 2020-24 5-year",
+  "rank": "ACS 2024 1-year"
+ }
+}
