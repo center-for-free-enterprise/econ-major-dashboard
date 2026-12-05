@@ -19,9 +19,9 @@ on:
         description: "dry-run only: reuse the bundle built by this earlier run id (skips the build and its ~2.9 GB download)"
         type: string
         default: ""
-  # UTEP: monthly check only (probe + keep-alive + an issue when Census has something new). Builds stay manual.
+  # UTEP: twice-monthly check only (probe + keep-alive + an issue when Census has something new). Builds stay manual.
   schedule:
-    - cron: "23 19 3 * *"      # 3rd of each month, 19:23 UTC
+    - cron: "23 19 3,17 * *"   # 3rd and 17th of each month, 19:23 UTC (a single Census timeout never reaches the 45-day note)
 
 permissions: {}
 
