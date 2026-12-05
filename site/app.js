@@ -47,6 +47,7 @@
   var ORIGINAL = 'https://github.com/bryanpcutsinger/econ-major-dashboard';   // UTEP fork
   var C4FE = 'https://www.utep.edu/business/c4fe/';
   var ECONFIN = 'https://www.utep.edu/business/economics-and-finance/';   // UTEP Department of Economics and Finance
+  var ADVISING = 'https://www.utep.edu/business/undergraduateprograms/advisingresources/undergraduateadvising.html';   // Hunt College undergraduate advising
   var BLEEMER = 'https://doi.org/10.1257/app.20200447';   // Bleemer and Mehta (2022), AEJ: Applied; Zotero XTC9VCJ5; text approved 2026-10-26
 
   var state = { major: '', t: 0, jobList: 'mine', jobGrad: false, rankGrad: false, rankFull: true,
@@ -565,7 +566,9 @@
       '<p class="credit">Adapted, with permission, from the dashboard Bryan Cutsinger built for his principles course at Florida Atlantic University ' +
       '(<a href="' + ORIGINAL + '">original code</a>). UTEP version by the <a href="' + C4FE + '">Center for Free Enterprise</a>, ' +
       'Woody L. Hunt College of Business, The University of Texas at El Paso.</p>' +
-      '<p>Interested in economics at UTEP? Visit the <a href="' + ECONFIN + '">Department of Economics and Finance</a>.</p></div>';
+      '<p>Interested in economics at UTEP? Visit the <a href="' + ECONFIN + '">Department of Economics and Finance</a>, ' +
+      'talk with an <a href="' + ADVISING + '">undergraduate advisor</a>, or explore student programs at the ' +
+      '<a href="' + C4FE + '">Center for Free Enterprise</a>.</p></div>';
   }
   function shell() {
     var h = '';
