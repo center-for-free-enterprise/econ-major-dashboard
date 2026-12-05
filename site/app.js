@@ -558,7 +558,7 @@
   function footer() {
     var s = staleNote(D.lastChecked, new Date());
     var lc = s.footer ? ' Last checked for new data: ' + esc(s.footer) + '.' : '';
-    return '<div class="footer"><p><strong>The data update automatically.</strong> Data: U.S. Census Bureau, American Community Survey ' +
+    return '<div class="footer"><p><strong>We check monthly for new Census data.</strong> Data: U.S. Census Bureau, American Community Survey ' +
       yearsText(D.manifest.years.rank) + ' and ' + yearsText(D.manifest.years.other) + '.' + lc + '</p>' +
       '<p>Our calculations, following the methods of the New York Fed and Holian and Chiu (2026), and adapted from Bartsch (2026). ' +
       'Majors are our own grouping of Census degree codes into the New York Fed’s 73 majors; job names are the Census Bureau’s.</p>' +

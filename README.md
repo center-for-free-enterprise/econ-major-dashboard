@@ -20,6 +20,11 @@ Woody L. Hunt College of Business, UTEP. It does not pull from or depend on the 
   (`verdictText()` in `site/app.js`).
 - **Root redirect and 404:** `index.html` at the repo root sends visitors to `site/`; `404.html` is a branded not-found page.
 - **Branding:** UTEP 2026 Visual Brand Guide colors and fonts (Inter / Inter Tight).
+- **Monthly data check:** `data-check` runs on the 3rd of each month in probe-only mode. It updates
+  `data/last-checked.json` (the date in the footer; the page warns after 45 days without a check) and opens one GitHub
+  issue when Census has new files (`pending`: some out; `new_vintage`: both the 1-year and 5-year files out) or may have
+  revised them (`revision_suspect`). Building and publishing stay manual: run `data-check` in `build-only` mode and
+  review its report. A workflow that publishes a full rebuild still has to be added before the first new vintage.
 - **National panels** (side by side, lifetime, same job, rank, cause) follow the original methods; the bundle live
   as of December 2026 was built by the original project, and later bundles are built here.
 

@@ -19,9 +19,9 @@ on:
         description: "dry-run only: reuse the bundle built by this earlier run id (skips the build and its ~2.9 GB download)"
         type: string
         default: ""
-  # The monthly schedule is armed at step 11.9, after the 1/12/2027 lecture (ruling D8):
-  # schedule:
-  #   - cron: "17 13 3 * *"
+  # UTEP: monthly check only (probe + keep-alive + an issue when Census has something new). Builds stay manual.
+  schedule:
+    - cron: "23 19 3 * *"      # 3rd of each month, 19:23 UTC
 
 permissions: {}
 
@@ -35,7 +35,7 @@ concurrency:
 
 jobs:
   probe:
-    if: inputs.mode == 'probe-only'
+    if: github.event_name == 'schedule' || inputs.mode == 'probe-only'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -71,7 +71,7 @@ jobs:
 
   keepalive:
     needs: probe
-    if: always() && inputs.mode == 'probe-only'
+    if: always() && (github.event_name == 'schedule' || inputs.mode == 'probe-only')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     permissions:
@@ -130,6 +130,50 @@ jobs:
             sleep 10
           done
           echo "Pages did not build $SHA within 4 min of the request" | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
+
+  notify:
+    # UTEP: open one issue (GitHub emails the repo's watchers) when Census has new or revised files. One open issue per
+    # decision and live bundle, so a monthly "pending" does not pile up. Builds stay manual (README).
+    needs: probe
+    if: >-
+      (github.event_name == 'schedule' || inputs.mode == 'probe-only') &&
+      contains(fromJSON('["pending", "new_vintage", "revision_suspect"]'), needs.probe.outputs.decision)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open an issue unless one is already open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DECISION: ${{ needs.probe.outputs.decision }}
+          PROBE_B64: ${{ needs.probe.outputs.probe }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          echo "$PROBE_B64" | base64 -d > probe.json
+          LIVE=$(python3 -c 'import json; print(json.load(open("probe.json")).get("live", "?"))')
+          case "$DECISION" in
+            pending)          WHAT="some new Census files are out (not all yet)";;
+            new_vintage)      WHAT="a new Census vintage is fully out: time to rebuild";;
+            revision_suspect) WHAT="Census may have revised the files behind the live data";;
+          esac
+          TITLE="Census data check: $DECISION (live bundle $LIVE)"
+          if gh issue list -R "$REPO" --state open --limit 200 --json title --jq '.[].title' | grep -qxF "$TITLE"; then
+            echo "Already open: $TITLE" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
+          fi
+          {
+            echo "The monthly data check found that $WHAT."
+            echo
+            echo "Reasons reported by the probe:"
+            python3 -c 'import json; [print("- " + r) for r in json.load(open("probe.json")).get("reasons", [])]'
+            echo
+            echo "Run: $RUN_URL"
+            echo
+            echo "Next steps (manual, see README): when the decision is \`new_vintage\`, run **data-check** in \`build-only\` mode"
+            echo "and review its report before publishing. A \`pending\` issue can be closed once the remaining files are out."
+          } > body.md
+          gh issue create -R "$REPO" --title "$TITLE" --body-file body.md | tee -a "$GITHUB_STEP_SUMMARY"
 
   build:
     if: inputs.mode == 'build-only'
