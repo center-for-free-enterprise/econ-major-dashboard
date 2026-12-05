@@ -1,13 +1,10 @@
 {
  "confirmed": {},
- "decision": "error",
- "errors": [
-  "HEAD https://www2.census.gov/programs-surveys/acs/data/pums/2025/1-Year/csv_pus.zip: TimeoutError: The read operation timed out",
-  "HEAD https://www2.census.gov/programs-surveys/acs/data/pums/2025/5-Year/csv_pus.zip: TimeoutError: The read operation timed out"
- ],
- "last_attempt": "2026-12-05T01:45:19Z",
- "last_success": "2026-11-12T02:10:18Z",
+ "decision": "nothing",
+ "errors": [],
+ "last_attempt": "2026-12-05T01:53:51Z",
+ "last_success": "2026-12-05T01:53:51Z",
  "live": "2024-1yr_2020-24-5yr_6f8bddb5-txd061d0",
  "reasons": [],
- "run_url": "https://github.com/center-for-free-enterprise/econ-major-dashboard/actions/runs/47462558451"
+ "run_url": "https://github.com/center-for-free-enterprise/econ-major-dashboard/actions/runs/47463468722"
 }
