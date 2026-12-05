@@ -172,3 +172,6 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .brandbar img { height: 64px; width: auto; }
 @media (max-width: 480px) { .brandbar img { height: 48px; } }
 .credit { font-size: 14px; color: var(--muted); }
+
+/* UTEP: footer privacy line */
+.footer .small { font-size: 13px; color: var(--muted); }

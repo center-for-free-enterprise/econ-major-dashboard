@@ -568,7 +568,8 @@
       'Woody L. Hunt College of Business, The University of Texas at El Paso.</p>' +
       '<p>Interested in economics at UTEP? Visit the <a href="' + ECONFIN + '">Department of Economics and Finance</a>, ' +
       'talk with an <a href="' + ADVISING + '">undergraduate advisor</a>, or explore student programs at the ' +
-      '<a href="' + C4FE + '">Center for Free Enterprise</a>.</p></div>';
+      '<a href="' + C4FE + '">Center for Free Enterprise</a>.</p>' +
+      '<p class="small">We count visits with GoatCounter, which uses no cookies and collects no personal information.</p></div>';
   }
   function shell() {
     var h = '';

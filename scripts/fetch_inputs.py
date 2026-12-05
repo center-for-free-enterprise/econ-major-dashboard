@@ -4,6 +4,9 @@
     python3 scripts/fetch_inputs.py --pums       # also the two PUMS zips (~2.9 GB: ask-before)
     python3 scripts/fetch_inputs.py --into DIR   # write under DIR instead of the repo root (tests)
     python3 scripts/fetch_inputs.py --record     # add the current vintage's entries to spec/inputs.json from local files
+    python3 scripts/fetch_inputs.py --pums --accept-new
+                                                 # UTEP: also download inputs with no record and record them (a person
+                                                 # chose this by dispatching data-check with vintage = next)
 
 A file already present with the recorded sha256 is skipped. A download whose sha256 differs from the record is
 deleted and the script exits 2 (an upstream change needs a human). An input with no record exits 3: run --record
@@ -59,12 +62,21 @@ def write_provenance(dest, url, headers, digest):
         f"sha256: {digest}\nmethod: scripts/fetch_inputs.py --pums\n")
 
 
-def fetch(pums=False, into=ROOT):
+def fetch(pums=False, into=ROOT, accept_new=False):
     rec = json.loads(RECORD.read_text()) if RECORD.exists() else {}
     status = 0
     for p in wanted(pums):
         key = str(p.relative_to(ROOT))
         r = rec.get(key)
+        if r is None and accept_new:
+            dest = Path(into) / key
+            tmp, headers = download(V.urls[p], dest)
+            got = sha(tmp)
+            tmp.replace(dest)
+            if p in V.pums:
+                write_provenance(dest, V.urls[p], headers, got)
+            print(f"accepted   {key} ({dest.stat().st_size:,} bytes, sha256 {got[:12]})")
+            continue
         if r is None:
             print(f"NO RECORD  {key}: run --record after a person accepts the file")
             status = max(status, 3)
@@ -105,8 +117,12 @@ if __name__ == "__main__":
     ap.add_argument("--pums", action="store_true")
     ap.add_argument("--into", default=str(ROOT))
     ap.add_argument("--record", action="store_true")
+    ap.add_argument("--accept-new", action="store_true", help="download and record inputs that have no record yet")
     a = ap.parse_args()
     if a.record:
         record()
     else:
-        sys.exit(fetch(a.pums, a.into))
+        code = fetch(a.pums, a.into, a.accept_new)
+        if a.accept_new and code == 0 and Path(a.into).resolve() == ROOT:
+            record()
+        sys.exit(code)

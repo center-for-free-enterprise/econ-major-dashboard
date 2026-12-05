@@ -6,10 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "probe-only = probe + keep-alive commit; build-only = runner build, no publish; dry-run = forced new vintage to a scratch copy + test issue (both ~2.9 GB)"
+        description: "probe-only = probe + keep-alive commit; build-only = runner build, no publish; publish = build, run the gates, and publish to the site if all pass; rollback = restore the previous bundle; dry-run = forced new vintage to a scratch copy + test issue (build modes ~2.9 GB)"
         type: choice
-        options: [probe-only, build-only, dry-run]
+        options: [probe-only, build-only, publish, rollback, dry-run]
         default: probe-only
+      vintage:
+        description: "build-only and publish: current = the year in spec/vintage.json; next = one year on (new Census data: downloads and records the new files)"
+        type: choice
+        options: [current, next]
+        default: current
       fixture:
         description: "Test only: probe-only + error = empty recording (forces the error path); dry-run + hold = a dictionary missing one SCHL code (forces a gate hold)"
         type: choice
@@ -195,19 +200,131 @@ jobs:
           python3 --version | tee -a "$GITHUB_STEP_SUMMARY"
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes --only-binary=:all: -r requirements.lock
+      - name: Use the next vintage (one year on)
+        if: inputs.vintage == 'next'
+        run: |
+          python3 scripts/shift_vintage.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Build from zero (no publish)
+        env:
+          ACCEPT: ${{ inputs.vintage == 'next' && '--accept-new' || '' }}
         run: |
           PY="$RUNNER_TEMP/venv/bin/python"
           L=$(python3 -c 'import json; print(json.load(open("data/current.json"))["bundle"])')
           mkdir -p "$RUNNER_TEMP/live" && cp -R "data/bundles/$L" "$RUNNER_TEMP/live/"
           { echo '### Runner build'; echo '| step | time | peak memory | free disk after | result |'; echo '|---|---|---|---|---|'; } >> "$GITHUB_STEP_SUMMARY"
           set -e
-          $PY scripts/measure.py "fetch inputs (with PUMS)" -- $PY scripts/fetch_inputs.py --pums
+          $PY scripts/measure.py "fetch inputs (with PUMS)" -- $PY scripts/fetch_inputs.py --pums $ACCEPT
           $PY scripts/measure.py "extract 5-year" -- $PY scripts/extract_acs5.py
           $PY scripts/measure.py "rank build" -- $PY scripts/build_rank_panel.py
           $PY scripts/measure.py "5-year build" -- $PY scripts/build_acs5_panels.py
           $PY scripts/probe.py --out "$RUNNER_TEMP/probe.json" || echo "probe: error (H9 then reports it)"
           $PY scripts/runner_report.py --live-copy "$RUNNER_TEMP/live/$L" --probe "$RUNNER_TEMP/probe.json"
+
+  publish:
+    # UTEP: the only path that publishes a full rebuild to the site. Builds from zero (Texas local panel included),
+    # runs every hard gate against the live bundle (scripts/publish.py), and commits to main only if all pass.
+    # The term freeze in spec/term.json is the original course's; a manual publish overrides it (--publish-in-term).
+    if: inputs.mode == 'publish'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Free disk and install the locked packages
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet --require-hashes --only-binary=:all: -r requirements.lock
+      - name: Use the next vintage (one year on)
+        if: inputs.vintage == 'next'
+        run: |
+          python3 scripts/shift_vintage.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Build from zero
+        env:
+          ACCEPT: ${{ inputs.vintage == 'next' && '--accept-new' || '' }}
+        run: |
+          PY="$RUNNER_TEMP/venv/bin/python"
+          { echo '### Runner build'; echo '| step | time | peak memory | free disk after | result |'; echo '|---|---|---|---|---|'; } >> "$GITHUB_STEP_SUMMARY"
+          set -e
+          $PY scripts/measure.py "fetch inputs (with PUMS)" -- $PY scripts/fetch_inputs.py --pums $ACCEPT
+          $PY scripts/measure.py "extract 5-year" -- $PY scripts/extract_acs5.py
+          $PY scripts/measure.py "rank build" -- $PY scripts/build_rank_panel.py
+          $PY scripts/measure.py "5-year build" -- $PY scripts/build_acs5_panels.py
+          $PY scripts/probe.py --out "$RUNNER_TEMP/probe.json" || echo "probe: error (H9 then reports it)"
+      - name: Gates, then publish if all pass
+        id: pub
+        run: |
+          PY="$RUNNER_TEMP/venv/bin/python"
+          B=$(python3 -c 'from pathlib import Path; b = sorted(Path("data/bundles").iterdir(), key=lambda p: (p / "manifest.json").stat().st_mtime); print(b[-1].name)')
+          D1=$(python3 -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.dict1)')
+          D5=$(python3 -c 'import sys; sys.path.insert(0, "scripts"); from vintage import V; print(V.dict5)')
+          echo "### Publish $B" >> "$GITHUB_STEP_SUMMARY"
+          set +e
+          $PY scripts/publish.py "$B" --dictionary-1y "$D1" --dictionary-5y "$D5" --probe "$RUNNER_TEMP/probe.json" \
+              --publish-in-term --issue-out "$RUNNER_TEMP/issue.md" | tee "$RUNNER_TEMP/publish.txt"
+          CODE=${PIPESTATUS[0]}
+          set -e
+          [ -s "$RUNNER_TEMP/issue.md" ] && cat "$RUNNER_TEMP/issue.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$CODE" != "0" ]; then
+            echo "**Held: a gate failed. Nothing was published; the site is unchanged.**" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "bundle=$B" >> "$GITHUB_OUTPUT"
+      - name: Commit and push to main
+        id: push
+        env:
+          B: ${{ steps.pub.outputs.bundle }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data spec/vintage.json spec/inputs.json
+          if git diff --cached --quiet; then echo "Nothing to publish: $B is already live." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          git commit -m "Publish $B"
+          git push || { git pull --rebase && git push; }
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "Published $B: data/current.json now names it; the previous bundle is kept for rollback." | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Make sure Pages serves the new commit
+        if: steps.push.outputs.sha != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.push.outputs.sha }}
+        run: |
+          for i in $(seq 1 30); do
+            set -- $(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq '.commit + " " + .status' 2>/dev/null)
+            if [ "$1" = "$SHA" ] && [ "$2" = "built" ]; then echo "Pages built $SHA" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+            [ $i = 10 ] && gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq '.status' || true
+            sleep 10
+          done
+          echo "Pages did not confirm a build of $SHA within 5 min: check the Actions tab" | tee -a "$GITHUB_STEP_SUMMARY"; exit 1
+
+  rollback:
+    # UTEP: restore the bundle that was live before the last publish (no rebuild; that bundle already passed the gates).
+    if: inputs.mode == 'rollback'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Roll back data/current.json
+        run: |
+          python3 scripts/publish.py --rollback | tee -a "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/current.json data/history.json
+          git commit -m "Roll back to $(python3 -c 'import json; print(json.load(open("data/current.json"))["bundle"])')"
+          git push || { git pull --rebase && git push; }
+      - name: Request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" --jq '.status' || true
 
   dry-build:
     if: inputs.mode == 'dry-run' && inputs.reuse_run == ''

@@ -20,6 +20,15 @@ Woody L. Hunt College of Business, UTEP. It does not pull from or depend on the 
   (`verdictText()` in `site/app.js`).
 - **Root redirect and 404:** `index.html` at the repo root sends visitors to `site/`; `404.html` is a branded not-found page.
 - **Branding:** UTEP 2026 Visual Brand Guide colors and fonts (Inter / Inter Tight).
+- **Publishing new data:** run `data-check` by hand (Actions tab). `build-only` builds and reports, publishing
+  nothing; `publish` builds from zero, runs every hard gate against the live bundle, and commits to `main` only if
+  all pass (a held run changes nothing and says which gate failed); `rollback` restores the bundle that was live
+  before the last publish. Set `vintage` to `next` for new Census data: the run moves `spec/vintage.json` one year on,
+  downloads the new files, records their checksums in `spec/inputs.json`, and commits both with the bundle. Run
+  `build-only` with `next` first and read its report; the first new year may hold on gate H8 (data dictionary) until
+  the baseline is updated by hand. A manual publish overrides the original course's term freeze (`spec/term.json`).
+- **Visit counts:** GoatCounter (`site/index.html`), account code `c4fe-econ-major`; no cookies, no personal data.
+  Links tagged `?utm_campaign=flyer` (or `slides`, `page`) show up as campaigns.
 - **Data check:** `data-check` runs on the 3rd and 17th of each month in probe-only mode. It updates
   `data/last-checked.json` (the date in the footer; the page warns after 45 days without a check) and opens one GitHub
   issue when Census has new files (`pending`: some out; `new_vintage`: both the 1-year and 5-year files out) or may have
